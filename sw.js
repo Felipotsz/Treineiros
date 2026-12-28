@@ -5,7 +5,7 @@
      atualizações do site (só a casca é trocada).
    Rode "python3 tools/validar.py --indexar" depois de mudar arquivos: ele atualiza a lista abaixo.
    Troque VERSAO para os aparelhos pegarem a versão nova da casca. */
-var VERSAO = "treineiros-e869cf5e37";
+var VERSAO = "treineiros-133ccbbdf5";
 var DADOS = "treineiros-dados";
 /* ARQUIVOS:INICIO */
 var ARQUIVOS = [
