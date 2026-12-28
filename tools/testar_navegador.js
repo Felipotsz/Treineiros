@@ -367,14 +367,14 @@ const contem = (p, ...trechos) => p.waitForFunction(t => t.every(x => (document.
     await p.context().close();
   }
 
-  console.log("17. Página de provas (dados reais): edições, semestres sem prova e em breve");
+  console.log("17. Página de provas (dados reais): edições e semestres sem prova");
   {
     const p = await novaPagina(browser, { reais: true, celular: true });
     await p.goto(BASE + "provas.html"); await p.waitForSelector(".ed");
     const t = await texto(p);
     ok(t.includes("Em 2021 não houve prova da ETEC nem da FATEC em nenhum semestre"), "2021 explicado uma vez, no topo do ano");
     ok(await p.locator(".ed--sem-prova").count() === 8, "8 semestres sem prova (2020/2, 2021/1, 2021/2, 2022/1 × ETEC e FATEC)");
-    ok((await p.locator(".ed--em-breve", { hasText: "Em breve" }).count()) >= 1, "FATEC 2027/1 (aplicada, ainda sem caderno oficial) aparece como em breve");
+    ok((await p.locator('.ed--ok a[href="simulado.html?id=fatec-2027-1sem"]').count()) === 1, "FATEC 2027/1 aparece como disponível, com link para o simulado");
     await p.locator(".chip", { hasText: "FATEC" }).click();
     ok((await p.locator(".ed .ed__banca", { hasText: "ETEC" }).count()) === 0 && (await p.locator(".ed .ed__banca", { hasText: "FATEC" }).count()) > 0, "filtro FATEC esconde ETEC");
     await p.locator(".chip", { hasText: "Todas" }).click(); await p.check("#f-nao");
