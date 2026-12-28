@@ -1,7 +1,7 @@
 /* Configurações do projeto. Edite aqui depois de publicar. */
 var Config = {
   // Endereço de "novo relato" no GitHub. O botão "Reportar erro" só usa este caminho se contatoEmail estiver vazio.
-  repoIssues: "https://github.com/Felipotsz/treineiros/issues/new",
+  repoIssues: "https://github.com/Felipotsz/Treineiros/issues/new",
   // E-mail que recebe os relatos de erro: o botão "Reportar erro" abre o aplicativo de e-mail com o relato pronto.
   contatoEmail: "educacao.treineiros@gmail.com",
   // Onde baixar os cadernos e gabaritos oficiais. O site não guarda mais os PDFs: a tela de abertura de cada prova
