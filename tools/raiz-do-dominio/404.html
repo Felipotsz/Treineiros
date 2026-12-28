@@ -6,13 +6,14 @@
 <meta name="robots" content="noindex">
 <title>Treineiros</title>
 <script>
-/* O GitHub Pages diferencia maiúsculas: /Treineiros/ não é /treineiros/. Quem digitar com maiúscula cai aqui
+/* O GitHub Pages diferencia maiúsculas: /treineiros/ não é /Treineiros/. Quem digitar com outra grafia cai aqui
    (o 404 da raiz do domínio) e é levado para o endereço certo, mantendo o resto do caminho. */
 (function () {
   var m = location.pathname.match(/^\/treineiros(\/.*)?$/i);
-  location.replace("/treineiros" + (m && m[1] ? m[1] : "/") + location.search + location.hash);
+  if (m && location.pathname.indexOf("/Treineiros") === 0) return;   // já está no endereço certo: não entra em laço
+  location.replace("/Treineiros" + (m && m[1] ? m[1] : "/") + location.search + location.hash);
 })();
 </script>
 </head>
-<body><p><a href="/treineiros/">Ir para o Treineiros</a></p></body>
+<body><p><a href="/Treineiros/">Ir para o Treineiros</a></p></body>
 </html>
