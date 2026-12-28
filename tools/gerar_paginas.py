@@ -17,7 +17,7 @@ PAGINAS_FIXAS = ["", "provas.html", "busca.html", "estudo.html", "redacao.html",
 
 def site():
     m = re.search(r'<meta property="og:url" content="([^"]+)"', (RAIZ / "index.html").read_text(encoding="utf-8"))
-    url = m.group(1) if m else "https://SEU-USUARIO.github.io/treineiros/"
+    url = m.group(1) if m else "https://SEU-USUARIO.github.io/Treineiros/"
     return url if url.endswith("/") else url + "/"
 
 

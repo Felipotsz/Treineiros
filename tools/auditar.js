@@ -8,8 +8,8 @@
    Uso, na raiz do projeto, com o servidor local no ar:
      npm install --no-save playwright axe-core
      node tools/auditar.js http://localhost:8000/
-   Para simular o GitHub Pages de projeto (usuario.github.io/treineiros/), sirva a pasta de cima
-   e passe o endereço com a subpasta: node tools/auditar.js http://localhost:8000/treineiros/ */
+   Para simular o GitHub Pages de projeto (usuario.github.io/Treineiros/), sirva a pasta de cima
+   e passe o endereço com a subpasta: node tools/auditar.js http://localhost:8000/Treineiros/ */
 const { chromium } = require("playwright");
 const fs = require("fs"), path = require("path");
 let axeFonte = null;
