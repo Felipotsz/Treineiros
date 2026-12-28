@@ -1,0 +1,1520 @@
+{
+  "id": "fatec-2027-1sem",
+  "banca": "FATEC",
+  "ano": 2027,
+  "semestre": 1,
+  "titulo": "Vestibular FATEC, 1º semestre de 2027",
+  "fonte": "Centro Paula Souza",
+  "dataExame": "2026-12-13",
+  "duracaoMinutos": 300,
+  "tema": "Literatura",
+  "questoes": [
+    {
+      "numero": 1,
+      "materia": "Biologia",
+      "assunto": "Evolução",
+      "origem": {
+        "numeroOriginal": 1
+      },
+      "enunciado": "<p>Em 1859, o naturalista britânico Charles Darwin publicou o livro <em>A origem das espécies, </em>no qual apresentou o conceito da seleção natural, ou sobrevivência dos mais aptos, como o mecanismo principal da evolução dos seres vivos. Essa publicação transformou o pensamento científico da época ao apresentar evidências evolutivas de que os seres vivos descendiam de ancestrais comuns e se modificaram ao longo do tempo. No entanto, essas evidências evolutivas também geraram muitas críticas e controvérsias na sociedade do século XIX, porque contestavam as visões criacionistas e fixistas vigentes, além de não explicarem como as características surgiram e como eram transmitidas. Uma das críticas ao darwinismo era que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "defendia que os caracteres adquiridos, por meio de geração espontânea, eram integralmente eliminados.",
+        "B": "formulava os conceitos de ancestralidade com base nos trabalhos desenvolvidos por Gregor Mendel.",
+        "C": "focava exclusivamente nas mutações genéticas, que eram conhecidas na época.",
+        "D": "ignorava as bases da herança genética e a origem das novas características.",
+        "E": "acreditava na herança de características adquiridas proposta por Carl von Linné."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Darwin explicou a seleção natural, mas não sabia <strong>como as características surgiam nem como eram herdadas</strong>: a genética de Mendel só foi redescoberta em 1900, e as mutações vieram depois. Essa lacuna foi uma das grandes críticas à teoria. Alternativa <strong>D</strong>.</p><p>A geração espontânea e a eliminação de caracteres adquiridos não fazem parte do darwinismo (A). Darwin não usou os trabalhos de Mendel, que ficaram esquecidos na época (B). As mutações genéticas não eram conhecidas no século XIX (C). A herança dos caracteres adquiridos é ideia de Lamarck, não de Lineu, e não foi a crítica feita a Darwin (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "darwinismo",
+        "hereditariedade"
+      ]
+    },
+    {
+      "numero": 2,
+      "materia": "Biologia",
+      "assunto": "Fisiologia humana",
+      "origem": {
+        "numeroOriginal": 2
+      },
+      "enunciado": "<p class=\"apoio\">A atividade física ajuda o sistema circulatório de muitas maneiras: melhora os níveis sanguíneos de colesterol e a regulação do açúcar no sangue; leva ao aumento da resposta do sistema nervoso parassimpático (não durante o exercício, mas durante o resto do dia), o que resulta, em repouso, na redução da frequência cardíaca e da pressão arterial; queima calorias, auxiliando, desse modo, a evitar a obesidade. Além disso, as pessoas que se exercitam regularmente têm frequências dos marcadores inflamatórios mais baixas, consequentemente, menos inflamações e riscos mais baixos de doença arterial.</p><p class=\"apoio\">TORTORA,G. J.&amp; GRABOWSKI, S. R. <em>Corpo Humano: fundamentos de anatomia e fisiologia. </em>Tradução de Maria Regina Borges. 6. ed. Porto Alegre: Artmed, 2006.</p><p>Baseando-se no texto, é correto afirmar que a atividade física regular ajuda a proteger o sistema circulatório porque atua</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "no aumento constante dos níveis de colesterol e de triglicerídeos no sangue, a fim de prevenir coágulos.",
+        "B": "na diminuição do consumo de glicose pelos músculos, a fim de evitar o sedentarismo.",
+        "C": "no aumento da atividade parassimpática, a fim de reduzir a frequência cardíaca em repouso.",
+        "D": "no aumento de gordura no corpo, inclusive de gordura abdominal, a fim de garantir a queima de calorias.",
+        "E": "no aumento dos parâmetros inflamatórios, a fim de evitar o rompimento dos capilares sanguíneos."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O texto diz que a atividade física aumenta a resposta do sistema nervoso <strong>parassimpático</strong> ao longo do dia, o que reduz a frequência cardíaca e a pressão arterial em repouso. Alternativa <strong>C</strong>.</p><p>O exercício melhora os níveis de colesterol, não os aumenta (A). Os músculos ativos consomem mais glicose, não menos (B). A atividade física queima calorias e reduz a gordura corporal (D). Quem se exercita tem marcadores inflamatórios mais baixos, não mais altos (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "sistema circulatório",
+        "atividade física"
+      ]
+    },
+    {
+      "numero": 3,
+      "materia": "Biologia",
+      "assunto": "Doenças e saúde",
+      "origem": {
+        "numeroOriginal": 3
+      },
+      "enunciado": "<p>O cólera é uma doença transmitida por água e alimentos contaminados. No romance <em>O Cortiço</em> (1890), de Aluísio Azevedo, a disseminação dessa doença era favorecida pela precariedade da cozinha, pela água poluída e pelo ar estagnado. Essas condições ambientais degradantes evidenciavam como o meio debilitava diretamente a saúde dos personagens. Como se pode observar na passagem: “As portas das latrinas não descansavam, era um abrir e fechar de cada instante, um entrar e sair sem tréguas. Não se demoravam lá dentro e vinham ainda amarrando as calças ou as saias; as crianças não se davam ao trabalho de lá ir, despachavam-se ali mesmo, no capinzal dos fundos, por detrás da estalagem ou no recanto das hortas.” O agente etiológico dessa doença é um tipo de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "vírus.",
+        "B": "fungo.",
+        "C": "verme.",
+        "D": "bactéria.",
+        "E": "protozoário."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O cólera é causado pela bactéria <em>Vibrio cholerae</em>, transmitida por água e alimentos contaminados por fezes, como sugere o trecho de <em>O Cortiço</em>. Alternativa <strong>D</strong>.</p><p>Vírus causam doenças como gripe e dengue (A). Fungos causam micoses (B). Vermes causam verminoses, como a ascaridíase (C). Protozoários causam doenças como a malária e a doença de Chagas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "cólera",
+        "bactérias",
+        "saneamento básico"
+      ]
+    },
+    {
+      "numero": 4,
+      "materia": "Biologia",
+      "assunto": "Biotecnologia",
+      "origem": {
+        "numeroOriginal": 4
+      },
+      "enunciado": "<p>Em 2022, a revista <em>Nature </em>publicou um artigo científico intitulado, em inglês “<em>Biofortified tomatoes provide a new route to Vitamina D sufficiency</em>”. O artigo apresenta uma pesquisa realizada com tomateiros, que sintetizam naturalmente a provitamina D3 — um precursor da vitamina D3 — em suas folhas e frutos verdes.</p><p>No entanto, à medida que o fruto amadurece, uma enzima específica converte a provitamina D3 em outras substâncias, que a planta utiliza para se defender. A fim de impedir essa conversão da provitamina D3 em outras substâncias, os cientistas utilizaram técnicas de edição genômica para inativar o gene responsável pela produção dessa enzima. Como resultado, a provitamina D3 deixa de se modificar e passa a se acumular no tomate maduro. Por esse motivo, esses tomateiros são classificados como biofortificados.</p><p>Quando essas plantas são expostas à luz solar ou à luz ultravioleta, ocorre a conversão da provitamina D3 acumulada em vitamina D3, que é a forma mais estável e útil para os seres humanos.</p><p>Ao realizarem a pesquisa descrita no texto, o principal objetivo dos cientistas foi</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "estimular o consumo de tomates biofortificados, a fim de combater a obesidade infantil causada pelo consumo em excesso de alimentos ricos em multiprocessados.",
+        "B": "orientar a população sobre a importância de expor os tomates biofortificados ao sol, a fim de aumentar a produção e o armazenamento de provitamina D3.",
+        "C": "combater a deficiência crônica de micronutrientes na população através do consumo de alimentos vegetais com vitamina D3.",
+        "D": "facilitar a conversão da provitamina D3 encontrada no tomate biofortificado maduro em enzimas, a fim de garantir a digestão e a absorção dos alimentos.",
+        "E": "aumentar a capacidade de defesa do tomateiro biofortificado contra pragas por meio de tricomas foliares com resinas tóxicas que repelem insetos mastigadores e fungos."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Os cientistas desligaram o gene da enzima que destruía a provitamina D3, para que ela se acumule no tomate maduro e vire vitamina D3 com a luz. O objetivo é oferecer uma <strong>fonte vegetal de vitamina D</strong> e combater a deficiência desse micronutriente. Alternativa <strong>C</strong>.</p><p>O texto não fala de obesidade infantil (A). Expor o tomate ao sol converte a provitamina em vitamina D3; não aumenta a produção de provitamina (B). A provitamina D3 não vira enzima, e o tomate não serve para ajudar a digestão (D). A pesquisa tirou da planta a substância que ela usava para se defender, ou seja, não reforçou a sua defesa (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "edição genômica",
+        "vitamina D"
+      ]
+    },
+    {
+      "numero": 5,
+      "materia": "Biologia",
+      "assunto": "Citologia",
+      "origem": {
+        "numeroOriginal": 5
+      },
+      "enunciado": "<p>No livro <em>A Canção da Célula</em>, publicado em 2023, o oncologista Siddhartha Mukherjee explora diversos conceitos de citologia, destacando o potencial único das células-tronco de se transformarem em tecidos especializados do corpo humano.</p><p>O autor ressalta que, na fase embrionária do desenvolvimento uterino, o embrião é constituído quase totalmente por células-tronco embrionárias.</p><p>Estas células são classificadas como pluripotentes, o que significa que possuem a capacidade de se diferenciar em qualquer tipo de tecido especializado do corpo humano.</p><p>Após o nascimento, durante o crescimento e o envelhecimento do organismo, a quantidade total de células-tronco diminui gradualmente, restando apenas células-tronco adultas, que são multipotentes e podem ser encontradas, por exemplo, na medula óssea, na pele, na polpa dos dentes e no fígado, onde desempenham um papel fundamental na substituição das células danificadas.</p><p>De acordo com o texto, sobre os tipos de células descritos, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "as multipotentes adquirem maior capacidade de multiplicação durante o crescimento e o envelhecimento do organismo humano.",
+        "B": "as multipotentes podem se diferenciar predominantemente em tipos celulares do próprio tecido onde estão localizadas.",
+        "C": "as pluripotentes são encontradas exclusivamente em determinados órgãos, como no fígado e na pele humana.",
+        "D": "as pluripotentes atuam no reparo contínuo dos órgãos e dos tecidos durante o envelhecimento do organismo.",
+        "E": "as pluripotentes e as multipotentes podem se diferenciar em qualquer tipo celular do organismo."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>As células-tronco adultas são <strong>multipotentes</strong>: diferenciam-se apenas em alguns tipos de célula, em geral os do tecido onde estão, como na medula óssea ou na pele. Alternativa <strong>B</strong>.</p><p>O texto diz que a quantidade de células-tronco diminui com o envelhecimento (A). As pluripotentes são as do embrião, não as de órgãos como fígado e pele (C). Quem atua no reparo dos tecidos ao longo da vida são as multipotentes (D). Só as pluripotentes podem originar qualquer tipo celular (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "células-tronco"
+      ]
+    },
+    {
+      "numero": 6,
+      "materia": "Biologia",
+      "assunto": "Ecologia",
+      "origem": {
+        "numeroOriginal": 6
+      },
+      "enunciado": "<p>Em 1956, João Guimarães Rosa publicou o romance <em>Grande Sertão: Veredas</em>, que reflete as expedições do escritor pelo Cerrado, durante as quais registrou a flora nativa detalhadamente.</p><p>Dentre as muitas plantas típicas descritas na obra, destacam-se, por exemplo, o <em>barbatimão</em>, com seu sistema radicular profundo; o a<em>ngico-do-Cerrado</em>, árvore com casca grossa e suberosa (com textura de cortiça); a <em>canela-de-ema</em>, com flores arroxeadas; o <em>jatobá-do-cerrado</em>, com folhas rígidas e casca espessa; e o <em>araticum-do-campo</em>, com troncos e galhos bastante retorcidos.</p><p>A alternativa que apresenta corretamente uma adaptação essencial à sobrevivência da flora nativa característica do bioma referido no texto é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a perda de folhas e flores vistosas na seca, que evita a infestação por parasitas e insetos polinizadores.",
+        "B": "o sistema radicular profundo, que permite alcançar os lençóis freáticos para garantir a absorção de água na estação seca.",
+        "C": "a presença de casca grossa e suberosa em muitas árvores, o que permite absorver a umidade atmosférica durante os períodos de chuva.",
+        "D": "a presença de galhos e troncos retorcidos, o que neutraliza a falta de gravidade específica no solo arenoso do planalto central.",
+        "E": "a presença de estruturas caulinares chamadas estômatos, o que permite armazenar reservas nutritivas e garantir a sobrevivência após uma estação seca."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>No Cerrado, a seca dura meses. Raízes muito profundas, como as do barbatimão citado no texto, alcançam a <strong>água do lençol freático</strong> e mantêm a planta viva na estação seca. Alternativa <strong>B</strong>.</p><p>A perda de folhas na seca reduz a perda de água; nada tem a ver com evitar polinizadores, que são úteis à planta (A). A casca grossa e suberosa protege do fogo e da perda de água, não absorve umidade do ar (C). Os galhos retorcidos estão ligados ao fogo e ao solo pobre e ácido; “falta de gravidade no solo” não existe (D). Estômatos ficam nas folhas e servem às trocas gasosas, não a guardar reservas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "Cerrado",
+        "biomas brasileiros"
+      ]
+    },
+    {
+      "numero": 7,
+      "materia": "Matemática",
+      "assunto": "Matrizes",
+      "origem": {
+        "numeroOriginal": 7
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 07 e 08.</p><p>Percy Jackson é o protagonista de alguns livros do autor Rick Riordan nos quais personagens, lugares e elementos da mitologia grega são transportados para o mundo contemporâneo. Um exemplo disso é <em>Mar de Monstros</em>, associado com a sequência 30–31–75–12, que corresponderia a coordenadas da região do Triângulo das Bermudas – uma área no Oceano Atlântico delimitada entre a Flórida (Estados Unidos), o arquipélago das Bermudas e Porto Rico.</p><p>A matriz \\(A = (a_{ij})_{3\\times 3}\\) é tal que</p><p>\\[a_{ij} = \\begin{cases} c_j, & \\text{se } i = 1 \\\\ c_{j+1}, & \\text{se } i = 2 \\\\ h_j, & \\text{se } i = 3 \\end{cases}\\]</p><p>em que:</p><ul><li>\\(c_1\\), \\(c_2\\), \\(c_3\\) e \\(c_4\\) são os quatro números das coordenadas do texto, na ordem em que aparecem;</li><li>\\(h_j\\), com \\(j\\) variando de 1 a 3, são afirmações sobre a Grécia Antiga tais que \\(h_j = 1\\) se ela for verdadeira, e \\(h_j = 0\\) se ela for falsa:<ul><li>\\(h_1\\): A navegação favoreceu as trocas comerciais e os contatos culturais entre os gregos e outros povos do Mediterrâneo.</li><li>\\(h_2\\): A expansão grega pelo Mediterrâneo resultou na fundação de colônias que, apesar dos vínculos culturais com suas cidades de origem, possuíam autonomia política.</li><li>\\(h_3\\): A expansão marítima foi conduzida por um Estado Grego unificado, que exercia autoridade política sobre as diferentes pólis.</li></ul></li></ul><p>Nessas condições, \\(a_{11} + a_{22} + a_{33}\\) é igual a</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "61.",
+        "B": "62.",
+        "C": "87.",
+        "D": "105.",
+        "E": "106."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Os números são \\(c_1 = 30\\), \\(c_2 = 31\\), \\(c_3 = 75\\) e \\(c_4 = 12\\). Então \\(a_{11} = c_1 = 30\\) e \\(a_{22} = c_{2+1} = c_3 = 75\\). Já \\(a_{33} = h_3\\): a Grécia Antiga nunca foi um Estado unificado, cada pólis era independente, então \\(h_3\\) é falsa e vale 0. A soma é 30 + 75 + 0 = <strong>105</strong>. Alternativa <strong>D</strong>.</p><p>106 (E) aparece quem considera \\(h_3\\) verdadeira. 61 (A) vem de usar \\(a_{22} = c_2 = 31\\), esquecendo o “\\(j+1\\)”, e 62 (B), do mesmo engano com \\(h_3 = 1\\). 87 (C) vem de usar \\(a_{22} = c_3\\) e \\(a_{11} = c_4 = 12\\), em vez de \\(c_1\\).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "Grécia Antiga"
+      ]
+    },
+    {
+      "numero": 8,
+      "materia": "Matemática",
+      "assunto": "Geometria analítica",
+      "origem": {
+        "numeroOriginal": 8
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 07 e 08.</p><p>Percy Jackson é o protagonista de alguns livros do autor Rick Riordan nos quais personagens, lugares e elementos da mitologia grega são transportados para o mundo contemporâneo. Um exemplo disso é <em>Mar de Monstros</em>, associado com a sequência 30–31–75–12, que corresponderia a coordenadas da região do Triângulo das Bermudas – uma área no Oceano Atlântico delimitada entre a Flórida (Estados Unidos), o arquipélago das Bermudas e Porto Rico.</p><p>Considere os números do texto. Para representar a localização do Mar de Monstros em um plano cartesiano, deseja-se construir um ponto \\(P\\) de tal forma que suas coordenadas sejam:</p><ul><li>a abscissa correspondente à diferença entre o maior e o menor dos quatro números; e</li><li>a ordenada correspondente ao valor absoluto da diferença entre os dois números restantes.</li></ul><p>Nessas condições, as coordenadas do ponto \\(P\\) são</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "(1; 63).",
+        "B": "(45; 19).",
+        "C": "(63; 19).",
+        "D": "(19; 45).",
+        "E": "(63; 1)."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O maior número é 75 e o menor é 12: a abscissa é 75 − 12 = 63. Sobram 30 e 31, e \\(|30 - 31| = 1\\) é a ordenada. Então \\(P = (63;\\ 1)\\). Alternativa <strong>E</strong>.</p><p>(1; 63) (A) troca a abscissa pela ordenada. (63; 19) (C) usa 31 − 12, e não a diferença entre os dois números restantes. (45; 19) (B) e (19; 45) (D) vêm de subtrair pares de números que não são os pedidos (75 − 30 e 31 − 12).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "plano cartesiano",
+        "módulo"
+      ]
+    },
+    {
+      "numero": 9,
+      "materia": "Matemática",
+      "assunto": "Razão e proporção",
+      "origem": {
+        "numeroOriginal": 9
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 09 a 11.</p><p>O cronograma de viagem, publicado no livro <em>A volta ao mundo em 80 dias</em>, de Júlio Verne, é esquematizado no quadro:</p><div class=\"tabela-rola\"><table><thead><tr><th scope=\"col\">Trecho da viagem</th><th scope=\"col\">Meio de transporte usado</th><th scope=\"col\">Tempo previsto</th></tr></thead><tbody><tr><td>De Londres ao Canal de Suez</td><td>Navio e trem</td><td>7 dias</td></tr><tr><td>Do Canal de Suez a Bombaim</td><td>Navio</td><td>13 dias</td></tr><tr><td>De Bombaim a Calcutá</td><td>Trem</td><td>3 dias</td></tr><tr><td>De Calcutá a Hong Kong</td><td>Navio</td><td>13 dias</td></tr><tr><td>De Hong Kong a Yokohama</td><td>Navio</td><td>6 dias</td></tr><tr><td>De Yokohama a São Francisco</td><td>Navio</td><td>22 dias</td></tr><tr><td>De São Francisco a Nova York</td><td>Trem</td><td>7 dias</td></tr><tr><td>De Nova York a Londres</td><td>Navio e trem</td><td>9 dias</td></tr></tbody></table></div><p>Qual dos percursos apresentados nas alternativas corresponde a um quarto do tempo total previsto para a viagem?</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "De Londres a Bombaim.",
+        "B": "De Bombaim a Hong Kong.",
+        "C": "De Calcutá a Yokohama.",
+        "D": "De Hong Kong a São Francisco.",
+        "E": "De São Francisco a Londres."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O total previsto é de 80 dias, e um quarto disso é 20 dias. De Londres a Bombaim são 7 + 13 = <strong>20 dias</strong>. Alternativa <strong>A</strong>.</p><p>De Bombaim a Hong Kong são 3 + 13 = 16 dias (B). De Calcutá a Yokohama são 13 + 6 = 19 dias (C). De Hong Kong a São Francisco são 6 + 22 = 28 dias (D). De São Francisco a Londres são 7 + 9 = 16 dias (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "tabela"
+      ]
+    },
+    {
+      "numero": 10,
+      "materia": "Matemática",
+      "assunto": "Estatística",
+      "origem": {
+        "numeroOriginal": 10
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 09 a 11.</p><p>O cronograma de viagem, publicado no livro <em>A volta ao mundo em 80 dias</em>, de Júlio Verne, é esquematizado no quadro:</p><div class=\"tabela-rola\"><table><thead><tr><th scope=\"col\">Trecho da viagem</th><th scope=\"col\">Meio de transporte usado</th><th scope=\"col\">Tempo previsto</th></tr></thead><tbody><tr><td>De Londres ao Canal de Suez</td><td>Navio e trem</td><td>7 dias</td></tr><tr><td>Do Canal de Suez a Bombaim</td><td>Navio</td><td>13 dias</td></tr><tr><td>De Bombaim a Calcutá</td><td>Trem</td><td>3 dias</td></tr><tr><td>De Calcutá a Hong Kong</td><td>Navio</td><td>13 dias</td></tr><tr><td>De Hong Kong a Yokohama</td><td>Navio</td><td>6 dias</td></tr><tr><td>De Yokohama a São Francisco</td><td>Navio</td><td>22 dias</td></tr><tr><td>De São Francisco a Nova York</td><td>Trem</td><td>7 dias</td></tr><tr><td>De Nova York a Londres</td><td>Navio e trem</td><td>9 dias</td></tr></tbody></table></div><p>Na área de Logística, conhecer o tempo médio de um cronograma auxilia na previsão de prazos e na avaliação da viabilidade da rota escolhida.</p><p>Como parte de um estudo, um grupo de alunos do curso de Logística da Fatec vai avaliar a confiabilidade do tempo previsto pelo cronograma de viagem apresentado no quadro.</p><p>Para essa análise, foram atribuídos pesos aos trechos de acordo com o meio de transporte utilizado:</p><ul><li>peso 3 para os trechos realizados apenas por trem;</li><li>peso 2 para os realizados apenas por navio; e</li><li>peso 1 para os realizados pela combinação de trem e navio.</li></ul><p>Considerando os tempos previstos apresentados na tabela e os pesos atribuídos a cada tipo de transporte, a média ponderada, em dias, dos tempos previstos para a realização dos trechos da viagem é mais próxima de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "5.",
+        "B": "10.",
+        "C": "15.",
+        "D": "20.",
+        "E": "25."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Trechos só de trem (peso 3): 3 e 7 dias. Só de navio (peso 2): 13, 13, 6 e 22 dias. Navio e trem (peso 1): 7 e 9 dias. Soma ponderada: 3 · (3 + 7) + 2 · (13 + 13 + 6 + 22) + 1 · (7 + 9) = 30 + 108 + 16 = 154. Soma dos pesos: 2 · 3 + 4 · 2 + 2 · 1 = 16. Média: 154 ÷ 16 ≈ 9,6, mais próxima de <strong>10</strong>. Alternativa <strong>B</strong>.</p><p>O gabarito oficial foi retificado para B. 20 (D) aparece para quem divide a soma ponderada pelo número de trechos (154 ÷ 8 ≈ 19), e não pela soma dos pesos. 5 (A), 15 (C) e 25 (E) não saem dos dados do quadro.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "média ponderada"
+      ],
+      "retificada": true
+    },
+    {
+      "numero": 11,
+      "materia": "Matemática",
+      "assunto": "Porcentagem",
+      "origem": {
+        "numeroOriginal": 11
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 09 a 11.</p><p>O cronograma de viagem, publicado no livro <em>A volta ao mundo em 80 dias</em>, de Júlio Verne, é esquematizado no quadro:</p><div class=\"tabela-rola\"><table><thead><tr><th scope=\"col\">Trecho da viagem</th><th scope=\"col\">Meio de transporte usado</th><th scope=\"col\">Tempo previsto</th></tr></thead><tbody><tr><td>De Londres ao Canal de Suez</td><td>Navio e trem</td><td>7 dias</td></tr><tr><td>Do Canal de Suez a Bombaim</td><td>Navio</td><td>13 dias</td></tr><tr><td>De Bombaim a Calcutá</td><td>Trem</td><td>3 dias</td></tr><tr><td>De Calcutá a Hong Kong</td><td>Navio</td><td>13 dias</td></tr><tr><td>De Hong Kong a Yokohama</td><td>Navio</td><td>6 dias</td></tr><tr><td>De Yokohama a São Francisco</td><td>Navio</td><td>22 dias</td></tr><tr><td>De São Francisco a Nova York</td><td>Trem</td><td>7 dias</td></tr><tr><td>De Nova York a Londres</td><td>Navio e trem</td><td>9 dias</td></tr></tbody></table></div><p>Em que porcentagem, nesse cronograma, o trem é utilizado como único meio de transporte?</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "5,00%",
+        "B": "8,75%",
+        "C": "12,50%",
+        "D": "16,25%",
+        "E": "20,00%"
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Só de trem são os trechos de Bombaim a Calcutá (3 dias) e de São Francisco a Nova York (7 dias): 10 dias de 80, ou 10 ÷ 80 = <strong>12,5%</strong>. Alternativa <strong>C</strong>.</p><p>8,75% (B) corresponde a 7 dias de 80, só um dos trechos. 5% (A) é 4 dias. 16,25% (D) é 13 dias, um único trecho de navio. 20% (E) é 16 dias, o total dos trechos que combinam navio e trem.</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 12,
+      "materia": "Matemática",
+      "assunto": "Operações e problemas",
+      "origem": {
+        "numeroOriginal": 12
+      },
+      "enunciado": "<p class=\"apoio\"><em>Shiro: uma escala de nuances</em>, inspira-se no livro <em>O País das Neves</em>, de Yasunari Kawabata (vencedor do Nobel de Literatura), e mostra 19 tons do branco – o branco, junção de todas as demais cores, serve como ponto de partida simbólico para pensar como o Japão carrega tantas nuances e sutilezas.</p><p class=\"fonte\">&lt;https://tinyurl.com/mtcy8swf&gt; Acesso em: 29.08.2026. Adaptado.</p><p>As alternativas apresentam diferentes denominações para os números, acompanhadas de exemplos que ilustram a lógica relativa a cada uma delas. Logo, é correto que o número apresentado no texto seja</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "feliz, quando as sucessivas somas dos quadrados de seus algarismos conduzir a 1, propriedade observada no 13, uma vez que 13 → 1<sup>2</sup> + 3<sup>2</sup> = 10 → 1<sup>2</sup> + 0<sup>2</sup> = 1.",
+        "B": "automórfico, por apresentar, ao ser elevado ao quadrado, um resultado cujos últimos algarismos formam o próprio número, propriedade observada no 25, uma vez que 25<sup>2</sup> = 625.",
+        "C": "de Harshad, por ser divisível pela soma de seus algarismos, propriedade observada no 18, uma vez que 18 ÷ (1 + 8) = 18 ÷ 9 = 2.",
+        "D": "narcisista, por ser igual a soma de seus algarismos elevados ao número de algarismos do número, propriedade observada no 153, uma vez que 1<sup>3</sup> + 5<sup>3</sup> + 3<sup>3</sup> = 153.",
+        "E": "perfeito, por ser igual à soma de seus divisores positivos menores que ele, propriedade observado no número 28, uma vez que 28 = 1 + 2 + 4 + 7 + 14."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O número do texto é 19 (os tons do branco). Somando os quadrados dos algarismos: \\(1^2 + 9^2 = 82\\); \\(8^2 + 2^2 = 68\\); \\(6^2 + 8^2 = 100\\); \\(1^2 + 0^2 + 0^2 = 1\\). Chegou a 1, então 19 é um número <strong>feliz</strong>. Alternativa <strong>A</strong>.</p><p>\\(19^2 = 361\\) não termina em 19, então não é automórfico (B). 1 + 9 = 10, e 19 não é divisível por 10, então não é de Harshad (C). \\(1^2 + 9^2 = 82 \\ne 19\\), então não é narcisista (D). 19 é primo: seu único divisor menor que ele é 1, então não é perfeito (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "números naturais"
+      ]
+    },
+    {
+      "numero": 13,
+      "materia": "Matemática",
+      "assunto": "Geometria plana",
+      "origem": {
+        "numeroOriginal": 13
+      },
+      "enunciado": "<p class=\"chamada\">Leia o diálogo entre Nick (de cabelo claro) e Charlie (de cabelo escuro) para responder às questões 13 e 14.</p>[[fig:1]]<p class=\"fonte\">OSEMAN, A. <em>Heartstopper, volume 1</em>: dois garotos, um encontro. São Paulo: Seguinte, 2021. pp. 61 e 64.</p><p>Suponha que, no momento do diálogo apresentado, um relógio analógico marque 10h45. Ao final do tempo que resta de treino, o menor ângulo formado entre os dois ponteiros está mais próximo de</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q13.webp",
+          "alt": "Quadrinho em preto e branco, num campo de rúgbi. Nick, de cabelo claro e segurando a bola, fala três balões: “… então já treinamos passe e pontos…”, “Ainda temos uns 15 minutos, então…” e “quer tentar o tackle?”. Charlie, de cabelo escuro e uniforme da escola, responde: “… Tackle?”. Nos quadros seguintes, os jogadores correm pelo gramado e Nick derruba Charlie num tackle."
+        }
+      ],
+      "alternativas": {
+        "A": "15°.",
+        "B": "30°.",
+        "C": "45°.",
+        "D": "60°.",
+        "E": "90°."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Nick diz que ainda restam uns 15 minutos de treino. Às 10h45 mais 15 minutos, o relógio marca 11h00: o ponteiro dos minutos está no 12 e o das horas no 11. Cada hora do mostrador vale 360° ÷ 12 = 30°, então o menor ângulo é <strong>30°</strong>. Alternativa <strong>B</strong>.</p><p>15° (A) é o ângulo de meia hora no mostrador. 45° (C), 60° (D) e 90° (E) correspondem a 1,5, 2 e 3 “horas” de distância entre os ponteiros, o que não ocorre às 11h00.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "ângulos",
+        "relógio"
+      ]
+    },
+    {
+      "numero": 14,
+      "materia": "Matemática",
+      "assunto": "Probabilidade",
+      "origem": {
+        "numeroOriginal": 14
+      },
+      "enunciado": "<p class=\"chamada\">Leia o diálogo entre Nick (de cabelo claro) e Charlie (de cabelo escuro) para responder às questões 13 e 14.</p>[[fig:1]]<p class=\"fonte\">OSEMAN, A. <em>Heartstopper, volume 1</em>: dois garotos, um encontro. São Paulo: Seguinte, 2021. pp. 61 e 64.</p><p>Imagine que, entre todas as palavras presentes no diálogo, uma delas seja escolhida aleatoriamente. Se a palavra escolhida contém a letra “<strong>t</strong>”, qual é a probabilidade de ela pertencer a uma fala de Nick?</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q13.webp",
+          "alt": "Quadrinho em preto e branco, num campo de rúgbi. Nick, de cabelo claro e segurando a bola, fala três balões: “… então já treinamos passe e pontos…”, “Ainda temos uns 15 minutos, então…” e “quer tentar o tackle?”. Charlie, de cabelo escuro e uniforme da escola, responde: “… Tackle?”. Nos quadros seguintes, os jogadores correm pelo gramado e Nick derruba Charlie num tackle."
+        }
+      ],
+      "alternativas": {
+        "A": "\\(\\dfrac{8}{9}\\)",
+        "B": "\\(\\dfrac{8}{15}\\)",
+        "C": "\\(\\dfrac{9}{16}\\)",
+        "D": "\\(\\dfrac{1}{15}\\)",
+        "E": "\\(\\dfrac{1}{9}\\)"
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Palavras com “t” nas falas de Nick: “então”, “treinamos”, “pontos”, “temos”, “minutos”, “então”, “tentar” e “tackle”, 8 ao todo. Na fala de Charlie, só “Tackle”. Das 9 palavras com “t”, 8 são de Nick: \\(\\frac{8}{9}\\). Alternativa <strong>A</strong>.</p><p>\\(\\frac{1}{9}\\) (E) é a chance de a palavra ser de Charlie. \\(\\frac{8}{15}\\) (B) e \\(\\frac{9}{16}\\) (C) dividem pelo número errado de palavras, e \\(\\frac{1}{15}\\) (D) também. Como a palavra já tem “t”, o total são só as 9 palavras com essa letra.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "probabilidade condicional"
+      ]
+    },
+    {
+      "numero": 15,
+      "materia": "Matemática",
+      "assunto": "Função logarítmica",
+      "origem": {
+        "numeroOriginal": 15
+      },
+      "enunciado": "<p>No livro <em>Grande Sertão: Veredas</em>, de João Guimarães Rosa, a água marca a paisagem, como expresso no trecho: “meu, em belo, é o Urucuia – paz das águas... É vida!”.</p><p>Entretanto, para além das águas que afloram e percorrem a paisagem, a região também abriga reservas subterrâneas, armazenadas em aquíferos como o Sistema Aquífero Urucuia. Nesse sentido, a crescente utilização dessas reservas subterrâneas tem impulsionado a perfuração de poços destinados a usos diversos. Assim, por vezes, é necessário analisar a taxa de bombeamento do poço (\\(Q\\)), o que pode demandar o emprego da equação de Thiem:</p><p>\\[Q = \\frac{2\\pi T\\,(h_1 - h_2)}{\\log_e (r_2 \\div r_1)}\\]</p><p>em que \\(T\\) é a transmissividade do aquífero, \\(h_1\\) e \\(h_2\\) são as alturas do nível de água em dois pontos de observação diferentes, respectivamente, às distâncias \\(r_1\\) e \\(r_2\\) do poço.</p><p>Considere que: \\(T = 2{,}0 \\times 10^{-3}\\ \\text{m}^2/\\text{s}\\), \\(h_1 - h_2 = 5\\ \\text{m}\\) e \\(r_2 \\div r_1 = e^2\\).</p><p>Nessas condições, a taxa de bombeamento do poço é, aproximadamente,</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "\\(20\\pi \\times 10^{-3}\\ \\text{m}^3/\\text{s}\\).",
+        "B": "\\(10\\pi \\times 10^{-3}\\ \\text{m}^3/\\text{s}\\).",
+        "C": "\\(5\\pi \\times 10^{-3}\\ \\text{m}^3/\\text{s}\\).",
+        "D": "\\(3\\pi \\times 10^{-3}\\ \\text{m}^3/\\text{s}\\).",
+        "E": "\\(2\\pi \\times 10^{-3}\\ \\text{m}^3/\\text{s}\\)."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Como \\(\\log_e e^2 = 2\\), temos \\(Q = \\dfrac{2\\pi \\cdot 2{,}0 \\times 10^{-3} \\cdot 5}{2} = 10\\pi \\times 10^{-3}\\ \\text{m}^3/\\text{s}\\). Alternativa <strong>B</strong>.</p><p>O gabarito oficial foi retificado para B. \\(20\\pi \\times 10^{-3}\\) (A) esquece de dividir por \\(\\log_e e^2 = 2\\). \\(5\\pi \\times 10^{-3}\\) (C) divide por 4, como se o logaritmo valesse 4. \\(3\\pi\\) (D) e \\(2\\pi \\times 10^{-3}\\) (E) não saem da fórmula com esses dados.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "logaritmo natural"
+      ],
+      "retificada": true
+    },
+    {
+      "numero": 16,
+      "materia": "Geografia",
+      "assunto": "Urbanização",
+      "origem": {
+        "numeroOriginal": 16
+      },
+      "enunciado": "<p class=\"apoio\">Eram cinco horas da manhã e o cortiço acordava, abrindo, não os olhos, mas a sua infinidade de portas e janelas alinhadas. [...]. Daí a pouco, em volta das bicas era um zunzum crescente; uma aglomeração tumultuosa de machos e fêmeas. Uns, após outros, lavavam a cara, incomodamente debaixo de um fio de água que escorria da altura de cinco palmos. O chão inundava-se. [...] O rumor crescia, condensando-se; o zunzum de todos os dias acentuava-se; já não se destacavam vozes dispersas, mas um só ruído compacto que enchia todo o cortiço. [...]. Da porta da venda que dava para o cortiço iam e vinham como formigas, fazendo compras.</p><p class=\"apoio\">AZEVEDO, Aluísio. <em>O Cortiço. </em>2. ed. São Paulo: Núcleo, 1995. p. 31-32.</p><p>De acordo com o trecho do livro escrito e ambientado na cidade do Rio de Janeiro, no final do século XIX, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o texto retrata a harmonia do planejamento urbano sanitarista da época, que priorizava o bem-estar coletivo e o acesso democrático à água encanada nas áreas periféricas.",
+        "B": "o ambiente descrito reflete a consolidação da cidade sustentável, onde o uso compartilhado de recursos hídricos minimizava os impactos ambientais do crescimento demográfico.",
+        "C": "o crescimento dos cortiços, no Rio de Janeiro do final do século XIX, foi impulsionado pelo sucesso das políticas governamentais de habitação popular e de distribuição de renda pós-abolição.",
+        "D": "o surgimento desse modelo de habitação coletiva esteve diretamente ligado ao processo de êxodo rural provocado pela rápida informatização das fábricas, naquele período, na cidade do Rio de Janeiro.",
+        "E": "a aglomeração descrita em torno das bicas evidencia a segregação socioespacial e a precariedade da infraestrutura de saneamento básico que caracterizavam as habitações coletivas urbanas naquele período."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O trecho mostra dezenas de moradores disputando as poucas bicas de água do cortiço. Isso revela a <strong>precariedade do saneamento</strong> e a segregação dos pobres em habitações coletivas no Rio de Janeiro do fim do século XIX. Alternativa <strong>E</strong>.</p><p>Não havia planejamento sanitarista nem água encanada para todos; o texto mostra o oposto (A). A cena é de aglomeração e falta de recursos, não de cidade sustentável (B). Os cortiços cresceram pela falta de políticas de habitação após a abolição, não pelo sucesso delas (C). A informatização das fábricas é muito posterior ao século XIX (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "segregação socioespacial",
+        "saneamento básico"
+      ]
+    },
+    {
+      "numero": 17,
+      "materia": "Geografia",
+      "assunto": "Agropecuária",
+      "origem": {
+        "numeroOriginal": 17
+      },
+      "enunciado": "<p class=\"apoio\">Uma nova vida começara com o aparecimento do cacau. O que acontecera antes, não contava. Engenhos e alambiques, plantações de cana e de café, legendas e histórias, tudo havia desaparecido para sempre, cresciam agora as roças de cacau e as novas legendas e histórias narrando como os homens lutavam entre si pela posse da terra.</p><p class=\"apoio\">AMADO, Jorge. <em>Gabriela, Cravo e Canela:</em> crônica de uma cidade do interior. 40. ed. São Paulo: Livraria Martins Editora, 1970. p. 49.</p><p>O trecho do romance, ambientado no primeiro terço do século XX, descreve a transição econômica de uma região brasileira e a dinâmica socioespacial decorrente da introdução de uma nova cultura agrícola. Com base no texto, é correto afirmar que a narrativa se passa no</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Recôncavo Baiano, na região de Salvador, marcado pela decadência dos antigos engenhos de açúcar e pela disputa por terras devolutas para a instalação de indústrias alimentícias.",
+        "B": "Oeste Paulista, na região de Presidente Prudente, caracterizado pelo avanço da fronteira agrícola sobre terras indígenas e pela substituição do cacau pela pecuária intensiva.",
+        "C": "Sertão Nordestino, na região de Petrolina, caracterizado pela transição da agricultura de subsistência para o agronegócio exportador de cacau.",
+        "D": "Sul da Bahia, na região de Ilhéus, marcado pela substituição de antigas lavouras pela cultura cacaueira e pelo processo de concentração fundiária e de grilagem de terras.",
+        "E": "Vale do Paraíba, na região de Pindamonhangaba, cenário de esgotamento do solo cacaueiro e posterior fragmentação das propriedades rurais em pequenas fazendas de agricultura familiar."
+      },
+      "gabarito": "D",
+      "explicacao": "<p><em>Gabriela, Cravo e Canela</em> se passa em <strong>Ilhéus, no sul da Bahia</strong>, onde o cacau substituiu lavouras antigas no início do século XX. A expansão veio com disputas violentas pela posse da terra, grilagem e concentração fundiária. Alternativa <strong>D</strong>.</p><p>O Recôncavo é região de cana-de-açúcar, e o texto não fala de indústrias (A). O Oeste Paulista foi área de café, não de cacau (B). O sertão nordestino é semiárido e não é região de cacau (C). O Vale do Paraíba foi área de café, e não há “solo cacaueiro” ali (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "cacau",
+        "concentração fundiária"
+      ]
+    },
+    {
+      "numero": 18,
+      "materia": "Geografia",
+      "assunto": "Agropecuária",
+      "origem": {
+        "numeroOriginal": 18
+      },
+      "enunciado": "<p class=\"apoio\">Um dia, meu irmão Zezé perguntou ao nosso pai o que era viver de morada. Por que não éramos também donos daquela terra, se lá havíamos nascido e trabalhado desde sempre. Por que a família Peixoto, que não morava na fazenda, era dita dona. Por que não fazíamos daquela terra nossa, já que dela vivíamos, plantávamos as sementes. Colhíamos o pão. Se dali retirávamos nosso sustento.</p><p class=\"apoio\">VIEIRA JUNIOR, Itamar. <em>Torto Arado</em>. São Paulo: Todavia, 2018. p. 185.</p><p>O trecho do romance aborda a realidade do espaço agrário brasileiro. A crítica presente no texto aponta diretamente para uma característica histórica da organização rural no Brasil, que é</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o predomínio de pequenas propriedades sustentáveis, onde os trabalhadores são os donos legais das terras que cultivam, podendo plantar, em regime de mutirão, alimentos vinculados ao agronegócio.",
+        "B": "a extinção dos vínculos informais de trabalho no campo, devido à fiscalização rígida que ocorreu a partir do fim da ditadura militar e garantiu direitos trabalhistas a todos os posseiros.",
+        "C": "o sucesso dos programas de reforma agrária, que foram aplicados ao longo ao século XX pelo Estado brasileiro e conseguiram distribuir os latifúndios familiares entre os trabalhadores locais.",
+        "D": "a modernização tecnológica das lavouras de exportação, que substituiu o trabalho humano por máquinas agrícolas modernas e causou o desemprego dos camponeses nativos.",
+        "E": "a contradição entre a função social da terra e a concentração fundiária, em que os donos legais não moram na fazenda e quem nela produz não é o proprietário."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>O narrador pergunta por que a família que mora, planta e colhe na terra não é dona dela, enquanto os Peixoto, que nem moram na fazenda, são. É a contradição entre a <strong>função social da terra</strong> e a concentração fundiária. Alternativa <strong>E</strong>.</p><p>O texto mostra trabalhadores sem a posse da terra, não pequenos proprietários (A). Os vínculos informais no campo não foram extintos (B). A reforma agrária no Brasil foi limitada e não distribuiu os latifúndios (C). O trecho não fala de máquinas nem de modernização (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "concentração fundiária",
+        "questão agrária"
+      ]
+    },
+    {
+      "numero": 19,
+      "materia": "Geografia",
+      "assunto": "Hidrografia",
+      "origem": {
+        "numeroOriginal": 19
+      },
+      "enunciado": "<p>O capítulo 2 do livro <em>Budapeste</em>, de Chico Buarque, apresenta um trecho no qual o protagonista José Costa descreve suas impressões sobre a capital húngara, formada a partir das vilas de Buda, área montanhosa e histórica, e Peste, área plana e comercial, que foram unificadas pelo rio Danúbio. Sobre esse rio, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "é o rio mais extenso da Europa, localizado inteiramente em território russo, desaguando no Mar Cáspio após passar por Moscou.",
+        "B": "nasce na Alemanha e é uma das principais rotas de transporte de cargas da Europa, desaguando no Mar Negro, entre a Romênia e a Ucrânia.",
+        "C": "atravessa o coração industrial da França e do Reino Unido, conectando Paris a Londres por meio de canais artificiais que deságuam no Canal da Mancha.",
+        "D": "corta a Península Ibérica de leste a oeste, sendo fundamental para a irrigação agrícola em Portugal e na Espanha, antes de desaguar no Oceano Atlântico.",
+        "E": "surge nos Alpes suíços, flui em direção ao norte e serve como uma das fronteiras naturais mais importantes entre a França e a Alemanha, desaguando no Mar do Norte."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O Danúbio <strong>nasce na Floresta Negra, na Alemanha</strong>, atravessa capitais como Viena e Budapeste e deságua no Mar Negro, num delta entre a Romênia e a Ucrânia. É uma via importante de transporte de cargas. Alternativa <strong>B</strong>.</p><p>O rio mais extenso da Europa, que corre pela Rússia até o Mar Cáspio, é o Volga (A). O Danúbio não passa pela França nem pelo Reino Unido (C). O rio que cruza a Península Ibérica até o Atlântico é o Tejo, entre outros (D). O rio que nasce nos Alpes suíços e corre para o Mar do Norte, na fronteira entre França e Alemanha, é o Reno (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Europa",
+        "rios"
+      ]
+    },
+    {
+      "numero": 20,
+      "materia": "Geografia",
+      "assunto": "Espaço urbano",
+      "origem": {
+        "numeroOriginal": 20
+      },
+      "enunciado": "<p>O livro <em>A Torre: O cotidiano das mulheres encarceradas pela ditadura</em>, escrito pela jornalista Luiza Villaméa, narra o cotidiano, a resistência e a solidariedade de mais de 40 mulheres presas políticas que foram trancafiadas na “Torre”, uma ala feminina centenária e precária do Presídio Tiradentes, no município de São Paulo, durante a ditadura militar brasileira. Esse presídio foi demolido entre 1972 e 1973 como parte do processo de expansão da linha 1 azul, do Metrô paulistano. O único resquício desse edifício que ainda está de pé é o Portal de Pedra, hoje um bem cultural tombado que pode ser encontrado na Avenida Tiradentes, 451. O apagamento físico do presídio e a manutenção de um monumento isolado exemplificam o conceito de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Segregação Socioespacial, decorrente da divisão da cidade em zonas periféricas, para a concentração das fábricas, e em núcleos de alta renda, espaço onde se concentram os presídios.",
+        "B": "Produção do Espaço Urbano, em que investimentos estatais em mobilidade priorizam fluxos em detrimento da preservação da memória histórica e social.",
+        "C": "Conurbação, definida pelo crescimento vertical de municípios vizinhos gerando a unificação de suas malhas metroviárias.",
+        "D": "Gentrificação, caracterizada pela desvalorização imobiliária que expulsa as classes populares das áreas periféricas para as áreas centrais.",
+        "E": "Sustentabilidade Urbana, definida pela redução das ilhas de calor na capital por meio do plantio de árvores nativas sobre os escombros preservados da ala feminina."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O Estado demoliu o presídio para expandir o metrô: o investimento em mobilidade e fluxos venceu a preservação de um lugar de memória da ditadura. É um exemplo da <strong>produção do espaço urbano</strong>. Alternativa <strong>B</strong>.</p><p>Presídios não se concentram em núcleos de alta renda, e o texto não fala de divisão entre fábricas e bairros ricos (A). Conurbação é o encontro das manchas urbanas de cidades vizinhas, não crescimento vertical (C). Gentrificação é a valorização de uma área que expulsa os moradores mais pobres (D). O texto não fala de ilhas de calor nem de plantio de árvores (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "produção do espaço urbano",
+        "memória"
+      ]
+    },
+    {
+      "numero": 21,
+      "materia": "Física",
+      "assunto": "Termologia",
+      "origem": {
+        "numeroOriginal": 21
+      },
+      "enunciado": "<p>No livro <em>Viagem ao Centro da Terra</em>, de Júlio Verne, escrito em 1864, o professor Lidenbrock não acreditava que o interior da Terra fosse quente. Ele dizia que, se a temperatura aumentasse muito a cada metro de descida, o calor a poucos quilômetros de profundidade seria suficiente para derreter o próprio ferro. Para ele, o interior do planeta era frio e habitável. Porém, hoje sabemos que o cientista do livro estava errado. À medida que avançamos em direção ao centro da Terra, a temperatura e o calor aumentam. Pensando na estrutura da Terra e nas leis da Termodinâmica, podemos afirmar corretamente que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "o calor do interior do planeta provém da energia residual de sua formação e do decaimento de elementos radioativos, que emitem energia.",
+        "B": "a temperatura da Terra aumenta na descida porque o calor emitido pelos raios solares penetra na crosta e fica armazenado de forma permanente no manto superior.",
+        "C": "o calor da Terra é gerado pela expansão térmica da água existente no núcleo interno, processo esse que alivia a pressão interna e solidifica os metais do núcleo externo.",
+        "D": "a energia térmica concentrada no núcleo da Terra se desloca até as camadas externas exclusivamente por irradiação no vácuo, impedindo o aquecimento do manto terrestre.",
+        "E": "a Terra se comporta como um sistema termodinâmico isolado, o que garante que a temperatura de todas as camadas internas permaneça idêntica à temperatura média da superfície."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O interior da Terra é quente por dois motivos: o calor que restou da <strong>formação do planeta</strong> e o liberado pelo <strong>decaimento de elementos radioativos</strong>, como urânio, tório e potássio. Alternativa <strong>A</strong>.</p><p>A radiação solar aquece só a superfície, não o manto (B). O núcleo é de ferro e níquel, não de água (C). O calor sobe pelo interior por condução e convecção; não há vácuo dentro da Terra (D). As camadas têm temperaturas muito diferentes, e a Terra troca energia com o espaço, então não é um sistema isolado (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "estrutura da Terra",
+        "calor interno"
+      ]
+    },
+    {
+      "numero": 22,
+      "materia": "Química",
+      "assunto": "Química orgânica",
+      "origem": {
+        "numeroOriginal": 22
+      },
+      "enunciado": "<p>Leia um trecho do conto <em>Primas de Sapucaia</em> para responder à questão.</p><p class=\"apoio\">Felizes os cães, que pelo faro dão com os amigos!</p><p class=\"fonte\">ASSIS, Machado de. <em>Histórias sem data.</em> Rio de Janeiro: B. L. Garnier, 1884, p. 136. Adaptado.</p><p>No conto, o narrador, após perder uma mulher de vista, inveja a capacidade dos cães de localizar pessoas pelo olfato. Esses animais conseguem reconhecer uma pessoa pela mistura de compostos orgânicos voláteis que ela libera continuamente.</p><p>A figura representa a fórmula estrutural da 6–metil–hept–5–en–2–ona, um dos compostos orgânicos voláteis encontrados no odor da pele humana.</p>[[fig:1]]<p>Considerando a fórmula estrutural apresentada, é correto afirmar que esse composto é</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q22.webp",
+          "alt": "Fórmula estrutural em linhas (bastão) da 6-metil-hept-5-en-2-ona: uma cadeia em zigue-zague de sete carbonos, com um oxigênio ligado por dupla ligação ao segundo carbono, uma dupla ligação entre o quinto e o sexto carbonos e um grupo metil ramificado no sexto carbono."
+        }
+      ],
+      "alternativas": {
+        "A": "nitrogenado, cuja cadeia principal é formada por 5 átomos de carbono.",
+        "B": "halogenado, cuja cadeia principal é formada por 6 átomos de carbono.",
+        "C": "oxigenado, cuja cadeia principal é formada por 6 átomos de carbono.",
+        "D": "oxigenado, cuja cadeia principal é formada por 7 átomos de carbono.",
+        "E": "oxigenado, cuja cadeia principal é formada por 8 átomos de carbono."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O composto tem um oxigênio (grupo carbonila de cetona), então é <strong>oxigenado</strong>. O próprio nome indica a cadeia principal: “hept” significa <strong>7 carbonos</strong>; o metil é uma ramificação. Alternativa <strong>D</strong>.</p><p>Não há nitrogênio na fórmula (A) nem halogênio (B). Com 6 carbonos a cadeia seria “hex” (C). 8 é o total de carbonos contando o metil, que não faz parte da cadeia principal (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "cadeia carbônica",
+        "cetonas"
+      ]
+    },
+    {
+      "numero": 23,
+      "materia": "Química",
+      "assunto": "Termoquímica",
+      "origem": {
+        "numeroOriginal": 23
+      },
+      "enunciado": "<p>Leia o trecho do livro <em>Ensaio sobre a cegueira</em>, de José Saramago, para responder à questão.</p><p class=\"apoio\">… uma chuvinha miúda, ao princípio nem conseguia chegar ao chão esbraseado, transformava-se logo em vapor.</p><p class=\"fonte\">SARAMAGO, José. <em>Ensaio sobre a cegueira</em>. São Paulo: Companhia das Letras, 1995. p. 124.</p><p>A equação termoquímica representa a transformação que ocorre e a quantidade de energia absorvida por 1 mol de água nesse processo:</p><p>\\[\\text{H}_2\\text{O}(\\ell) \\rightarrow \\text{H}_2\\text{O(g)} \\qquad \\Delta H = +40{,}7\\ \\text{kJ/mol}\\]</p><p>Considere que 270 g de água líquida sejam completamente vaporizados ao entrar em contato com os escombros.</p><p>A quantidade de energia absorvida pela água nesse processo, em kJ, é (Dado: massa molar da água: 18 g/mol)</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "407,0.",
+        "B": "610,5.",
+        "C": "715,1.",
+        "D": "814,8.",
+        "E": "907,9."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>270 g ÷ 18 g/mol = 15 mol de água. Cada mol absorve 40,7 kJ: 15 · 40,7 = <strong>610,5 kJ</strong>. Alternativa <strong>B</strong>.</p><p>407,0 kJ (A) corresponde a 10 mol. 715,1 (C), 814,8 (D) e 907,9 kJ (E) não saem de 15 mol; 814 kJ, por exemplo, seria o valor de 20 mol.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "entalpia",
+        "mudança de estado"
+      ]
+    },
+    {
+      "numero": 24,
+      "materia": "Química",
+      "assunto": "Tabela periódica",
+      "origem": {
+        "numeroOriginal": 24
+      },
+      "enunciado": "<p class=\"chamada\">Considere o texto e a imagem da Tabela Periódica para responder às questões 24 e 25.</p><p>No livro <em>O sonho de Mendeleiev: a verdadeira história da Química</em>, o narrador menciona as observações feitas por Dobereiner sobre as propriedades dos elementos químicos. Em 1829, o professor Dobereiner notou que o recém-descoberto elemento bromo tinha propriedades semelhantes às do cloro e às do iodo. Dobereiner começou a estudar a lista dos elementos conhecidos e acabou descobrindo outros dois grupos de elementos com o mesmo padrão: o estrôncio tinha propriedades semelhantes às do cálcio e do bário; e o selênio também tinha propriedades similares às do enxofre e do telúrio.</p>[[fig:1]]<p>As propriedades químicas semelhantes mencionadas no texto podem ser explicadas pelo fato de os átomos desses elementos apresentarem</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q24.webp",
+          "alt": "Tabela periódica só com os símbolos dos elementos, sem números. Na coluna 2: Be, Mg, Ca, Sr, Ba, Ra (de cima para baixo). Na coluna 16: O, S, Se, Te, Po, Lv. Na coluna 17: F, Cl, Br, I, At, Ts. Cloro e enxofre estão no 3º período, bromo e cálcio no 4º, e bário no 6º."
+        }
+      ],
+      "alternativas": {
+        "A": "o mesmo número atômico.",
+        "B": "o mesmo número de camadas eletrônicas.",
+        "C": "o mesmo número de elétrons na camada de valência.",
+        "D": "a mesma carga nuclear.",
+        "E": "a mesma quantidade de nêutrons."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Cloro, bromo e iodo estão na mesma família (17); estrôncio, cálcio e bário, na 2; selênio, enxofre e telúrio, na 16. Elementos da mesma família têm o <strong>mesmo número de elétrons na camada de valência</strong>, o que explica propriedades químicas parecidas. Alternativa <strong>C</strong>.</p><p>Cada elemento tem um número atômico diferente (A), e com ele uma carga nuclear diferente (D). O número de camadas é igual no mesmo período, não na mesma família (B). O número de nêutrons varia e não define as propriedades químicas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "famílias",
+        "camada de valência"
+      ]
+    },
+    {
+      "numero": 25,
+      "materia": "Química",
+      "assunto": "Tabela periódica",
+      "origem": {
+        "numeroOriginal": 25
+      },
+      "enunciado": "<p class=\"chamada\">Considere o texto e a imagem da Tabela Periódica para responder às questões 24 e 25.</p><p>No livro <em>O sonho de Mendeleiev: a verdadeira história da Química</em>, o narrador menciona as observações feitas por Dobereiner sobre as propriedades dos elementos químicos. Em 1829, o professor Dobereiner notou que o recém-descoberto elemento bromo tinha propriedades semelhantes às do cloro e às do iodo. Dobereiner começou a estudar a lista dos elementos conhecidos e acabou descobrindo outros dois grupos de elementos com o mesmo padrão: o estrôncio tinha propriedades semelhantes às do cálcio e do bário; e o selênio também tinha propriedades similares às do enxofre e do telúrio.</p>[[fig:1]]<p>Com base nas posições dos elementos na tabela periódica, pode-se prever que, entre os elementos mencionados no texto, aquele que apresenta maior raio atômico é o</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q24.webp",
+          "alt": "Tabela periódica só com os símbolos dos elementos, sem números. Na coluna 2: Be, Mg, Ca, Sr, Ba, Ra (de cima para baixo). Na coluna 16: O, S, Se, Te, Po, Lv. Na coluna 17: F, Cl, Br, I, At, Ts. Cloro e enxofre estão no 3º período, bromo e cálcio no 4º, e bário no 6º."
+        }
+      ],
+      "alternativas": {
+        "A": "cloro.",
+        "B": "bromo.",
+        "C": "enxofre.",
+        "D": "bário.",
+        "E": "cálcio."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O raio atômico cresce de cima para baixo na família (mais camadas) e da direita para a esquerda no período. O <strong>bário</strong> está no 6º período e na família 2, à esquerda: tem o maior raio entre os citados. Alternativa <strong>D</strong>.</p><p>Cloro (A) e enxofre (C) estão no 3º período e à direita, com raios pequenos. Bromo (B) está no 4º período, também à direita. Cálcio (E) é da mesma família do bário, mas está no 4º período, com menos camadas.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "raio atômico",
+        "propriedades periódicas"
+      ]
+    },
+    {
+      "numero": 26,
+      "materia": "Química",
+      "assunto": "Estequiometria",
+      "origem": {
+        "numeroOriginal": 26
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 26 e 27.</p><p class=\"apoio\">The falling of other Wills had compressed the victim of my cruelty into the substance of the freshly-spread plaster; the lime of which, with the flames, and the ammonia from the carcass, had then accomplished the portraiture as I saw it.</p><p class=\"fonte\">POE, Edgar Allan. <em>The Black Cat.</em> 1843. &lt;https://tinyurl.com/44psjehu&gt; Acesso em: 26.09.2026.</p><p>No texto, o narrador atribui o aparecimento da imagem na parede à ação das chamas e de materiais como a cal, presente no reboco da parede. Revestimentos à base de cal sofrem endurecimento devido à reação do hidróxido de cálcio com o dióxido de carbono do ar, conforme a equação:</p><p>\\[\\text{Ca(OH)}_2\\text{(s)} + \\text{CO}_2\\text{(g)} \\rightarrow \\text{CaCO}_3\\text{(s)} + \\text{H}_2\\text{O}(\\ell)\\]</p><p>Suponha que, durante o endurecimento de um revestimento semelhante ao descrito no texto, 7,4 kg de Ca(OH)<sub>2</sub>(s) reajam completamente com dióxido de carbono atmosférico.</p><p>A massa de CO<sub>2</sub>(g) consumida nesse processo é, em quilogramas, de (Dados massas molares, em g/mol: Ca(OH)<sub>2</sub> = 74; CO<sub>2</sub> = 44)</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "2,2.",
+        "B": "4,0.",
+        "C": "4,4.",
+        "D": "7,4.",
+        "E": "9,0."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>A proporção é de 1 mol de Ca(OH)<sub>2</sub> para 1 mol de CO<sub>2</sub>. Em 7,4 kg = 7 400 g de Ca(OH)<sub>2</sub> há 7 400 ÷ 74 = 100 mol. Logo reagem 100 mol de CO<sub>2</sub>: 100 · 44 = 4 400 g = <strong>4,4 kg</strong>. Alternativa <strong>C</strong>.</p><p>2,2 kg (A) é metade da massa certa, como se a proporção fosse 2 para 1. 4,0 kg (B) seria a massa de 100 mol de outra substância, com massa molar 40. 7,4 kg (D) repete a massa de Ca(OH)<sub>2</sub>, e 9,0 kg (E) não sai da proporção.</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 27,
+      "materia": "Química",
+      "assunto": "Ligações químicas",
+      "origem": {
+        "numeroOriginal": 27
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 26 e 27.</p><p class=\"apoio\">The falling of other Wills had compressed the victim of my cruelty into the substance of the freshly-spread plaster; the lime of which, with the flames, and the ammonia from the carcass, had then accomplished the portraiture as I saw it.</p><p class=\"fonte\">POE, Edgar Allan. <em>The Black Cat.</em> 1843. &lt;https://tinyurl.com/44psjehu&gt; Acesso em: 26.09.2026.</p><p>Assinale a alternativa que contém a fórmula estrutural da substância descrita no texto que é liberada na carcaça.</p><p>(Dados os números atômicos: H (Z = 1); C (Z = 6); N (Z = 7); O (Z = 8); e Cℓ (Z = 17).)</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q27a.webp",
+          "alt": "Fórmula de Lewis H–Cl: um hidrogênio ligado a um cloro, que tem três pares de elétrons livres."
+        },
+        {
+          "src": "assets/img/fatec-2027-1sem/q27b.webp",
+          "alt": "Fórmula de Lewis da água: um oxigênio com dois pares de elétrons livres, ligado a dois hidrogênios, em forma angular."
+        },
+        {
+          "src": "assets/img/fatec-2027-1sem/q27c.webp",
+          "alt": "Fórmula de Lewis O=C=O: um carbono com duas ligações duplas, uma para cada oxigênio; cada oxigênio tem dois pares de elétrons livres."
+        },
+        {
+          "src": "assets/img/fatec-2027-1sem/q27d.webp",
+          "alt": "Fórmula de Lewis da amônia: um nitrogênio com um par de elétrons livres, ligado a três hidrogênios, em forma de pirâmide."
+        },
+        {
+          "src": "assets/img/fatec-2027-1sem/q27e.webp",
+          "alt": "Fórmula estrutural do metano: um carbono no centro, ligado a quatro hidrogênios."
+        }
+      ],
+      "alternativas": {
+        "A": "[[fig:1]]",
+        "B": "[[fig:2]]",
+        "C": "[[fig:3]]",
+        "D": "[[fig:4]]",
+        "E": "[[fig:5]]"
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O texto em inglês fala em “the <strong>ammonia</strong> from the carcass”: a amônia liberada pela carcaça. A amônia é NH<sub>3</sub>, um nitrogênio ligado a três hidrogênios, com um par de elétrons livres. Alternativa <strong>D</strong>.</p><p>H–Cl é o cloreto de hidrogênio (A). H<sub>2</sub>O é a água (B). O=C=O é o gás carbônico, que aparece na questão anterior, mas não no texto (C). CH<sub>4</sub> é o metano (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "fórmula estrutural",
+        "amônia"
+      ]
+    },
+    {
+      "numero": 28,
+      "materia": "Inglês",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 28
+      },
+      "enunciado": "<p>Leia a citação de Maya Angelou.</p><p class=\"apoio\">Life is not measured by the number of breaths we take, but by the moments that take our breath away.</p><p class=\"fonte\">&lt;https://tinyurl.com/4v9p83ht&gt; Acesso em: 07.09.2026.</p><p>Segundo a poeta, nossa vida deve ser medida</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "pelas promessas que cumprimos.",
+        "B": "pelas doenças que nos acometem.",
+        "C": "pelas dúvidas que solucionamos.",
+        "D": "pelos trabalhos que fizemos.",
+        "E": "pelas emoções que sentimos."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Maya Angelou diz que a vida não se mede pelo número de vezes que respiramos, mas pelos momentos que “nos tiram o fôlego” (“take our breath away”), ou seja, que nos emocionam. A vida se mede <strong>pelas emoções que sentimos</strong>. Alternativa <strong>E</strong>.</p><p>A citação não fala de promessas (A), doenças (B), dúvidas (C) nem trabalhos (D).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 29,
+      "materia": "Inglês",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 29
+      },
+      "enunciado": "<p>Leia o excerto do livro <em>Pride and Prejudice</em>, de Jane Austen, em que a protagonista Elizabeth se pronuncia.</p><p class=\"apoio\">There are few people whom I really love, and still fewer of whom I think well. The more I see of the world, the more am I dissatisfied with it; and every day confirms my belief of the inconsistency of all human characters, and of the little dependence that can be placed on the appearance of either merit or sense.</p><p class=\"fonte\">AUSTEN, Jane. <em>Pride and Prejudice</em>. Middlesex: Penguin Books, 1972. pp. 173-174.</p><p>De acordo com o excerto, a personagem mostra-se</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "desgostosa com as pessoas por não serem confiáveis.",
+        "B": "insatisfeita com as pessoas que não querem casar-se.",
+        "C": "certa de que ainda pode contar com algumas pessoas.",
+        "D": "solitária por não ter encontrado um grande amor.",
+        "E": "confiante de que as pessoas ainda tenham caráter."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Elizabeth diz que ama poucas pessoas, que quanto mais conhece o mundo mais insatisfeita fica e que se pode confiar pouco na aparência de mérito ou juízo das pessoas (“the little dependence that can be placed”). Ela está <strong>desgostosa com as pessoas por não serem confiáveis</strong>. Alternativa <strong>A</strong>.</p><p>O trecho não fala de casamento (B). Ela diz o contrário de poder contar com as pessoas (C) e de confiar no caráter delas (E). Não menciona a falta de um grande amor (D).</p>",
+      "explicacaoRevisada": false
+    },
+    {
+      "numero": 30,
+      "materia": "Inglês",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 30
+      },
+      "enunciado": "<p><strong>“Can you give me a hand moving these?”</strong></p>[[fig:1]]<p class=\"fonte\">&lt;https://tinyurl.com/4mc9tb3w&gt; Acesso em: 19.09.2026.</p><p>A partir da charge, podemos inferir que os livros “distópicos”, nas mãos da personagem, são</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q30.webp",
+          "alt": "Charge de Joe Dator numa livraria, com duas estantes: “Fiction” (ficção) e “Nonfiction” (não ficção). Uma funcionária carrega uma pilha de livros distópicos (1984, The Handmaid’s Tale, Fahrenheit 451, A Clockwork Orange, Brave New World, The Trial, The Hunger Games, The Road e Planet of the Apes) e pede ajuda a um colega, que está diante da estante de não ficção. A legenda é a pergunta dela: “Can you give me a hand moving these?”."
+        }
+      ],
+      "alternativas": {
+        "A": "relatos não ficcionais que agradam mais a adolescentes do que a adultos.",
+        "B": "documentos históricos que registram datas importantes do passado.",
+        "C": "contos fantásticos que entretêm jovens com muita imaginação.",
+        "D": "fábulas antigas propagando movimentos alarmistas.",
+        "E": "ficções que têm muita conexão com a realidade atual."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>A funcionária quer levar os livros distópicos da estante de ficção para a de não ficção. A piada é que essas ficções parecem cada vez mais com a realidade: são <strong>ficções muito ligadas à realidade atual</strong>. Alternativa <strong>E</strong>.</p><p>Os livros são romances, não relatos reais, e a charge não fala de público adolescente (A). Não são documentos históricos (B). A charge não os trata como contos fantásticos para entreter (C) nem como fábulas antigas (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "charge",
+        "distopia"
+      ]
+    },
+    {
+      "numero": 31,
+      "materia": "Inglês",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 31
+      },
+      "enunciado": "<p>Leia o poema “Dreams”, de Langston Hughes.</p>[[fig:1]]<p><strong>Glossário</strong> — <strong>Hold fast to:</strong> apegar-se a; <strong>Broken-winged:</strong> de asa quebrada; <strong>Barren field:</strong> campo estéril.</p><p>De acordo com o poema, sonhos são uma</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q31.webp",
+          "alt": "Poema “Dreams”, de Langston Hughes, em oito versos curtos, em inglês, seguido do endereço da fonte. O eu lírico pede duas vezes que nos apeguemos aos sonhos. Se os sonhos morrem, a vida vira um pássaro de asa quebrada que não pode voar; quando os sonhos se vão, a vida vira um campo estéril, coberto de neve."
+        }
+      ],
+      "alternativas": {
+        "A": "necessidade para termos vida e plenitude.",
+        "B": "liberdade permanente diante das incertezas.",
+        "C": "ilusão que atrapalha nossa capacidade de agir.",
+        "D": "espécie de morte que leva embora ambições e desejos.",
+        "E": "paisagem de beleza como um campo coberto por neve."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>O poema diz que sem sonhos a vida é um pássaro de asa quebrada, que não voa, e um campo estéril, congelado. Os sonhos são uma <strong>necessidade para termos vida e plenitude</strong>. Alternativa <strong>A</strong>.</p><p>O poema não fala de liberdade diante de incertezas (B). Os sonhos não atrapalham: é a falta deles que paralisa (C). A morte vem quando os sonhos se vão, não dos sonhos (D). O campo com neve é a imagem da vida sem sonhos, e é estéril, não bela (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "poema"
+      ]
+    },
+    {
+      "numero": 32,
+      "materia": "Inglês",
+      "assunto": "Verbos",
+      "origem": {
+        "numeroOriginal": 32
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 32 e 33.</p><p class=\"apoio\">“My sight is failing”, she [Clover] said finally. Even when I was young I could not have read what was written there. But it appears to me that that wall looks different. Are the Seven Commandments the same as they used to be, Benjamin?”</p><p class=\"apoio\">For once Benjamin consented to break his rule, and he read out to her what was written on the wall. There was nothing there now except a single Commandment. It ran:</p><p class=\"apoio\">ALL ANIMALS ARE EQUAL.<br>BUT SOME ANIMALS ARE MORE EQUAL THAN OTHERS.</p><p class=\"fonte\">ORWELL, George. <em>Animal Farm.</em> Harlow: Pearson Education Limited, 1996. pp. 80-81.</p><p>Na sentença “Are the Seven Commandments the same as they used to be, Benjamin?”, a locução verbal “used to” traz a ideia de que algo</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "continua acontecendo.",
+        "B": "tende a se tornar comum.",
+        "C": "não é mais usual.",
+        "D": "é feito costumeiramente.",
+        "E": "não pode ser alterado."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>“Used to” indica um hábito ou estado do passado que <strong>não acontece mais</strong>. Clover pergunta se os mandamentos são os mesmos que costumavam ser, desconfiando de que mudaram. Alternativa <strong>C</strong>.</p><p>“Used to” não indica continuidade (A), tendência (B) nem algo imutável (E). Algo feito costumeiramente no presente se diz com o presente simples ou com “be used to” (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "used to"
+      ]
+    },
+    {
+      "numero": 33,
+      "materia": "Inglês",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 33
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 32 e 33.</p><p class=\"apoio\">“My sight is failing”, she [Clover] said finally. Even when I was young I could not have read what was written there. But it appears to me that that wall looks different. Are the Seven Commandments the same as they used to be, Benjamin?”</p><p class=\"apoio\">For once Benjamin consented to break his rule, and he read out to her what was written on the wall. There was nothing there now except a single Commandment. It ran:</p><p class=\"apoio\">ALL ANIMALS ARE EQUAL.<br>BUT SOME ANIMALS ARE MORE EQUAL THAN OTHERS.</p><p class=\"fonte\">ORWELL, George. <em>Animal Farm.</em> Harlow: Pearson Education Limited, 1996. pp. 80-81.</p><p>George Orwell, ao escrever o livro <em>Animal Farm</em> (Revolução dos Bichos), fez uma alegoria à Revolução Russa de 1917. Em ambas as revoluções – a dos Bichos e a Russa – havia o objetivo de se ter uma sociedade igualitária.</p><p>Pelo excerto, pode-se afirmar corretamente que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "as revoluções citadas trouxeram a igualdade entre todos, com justiça e mesmas oportunidades.",
+        "B": "o ideal de igualdade foi corrompido pelos grupos dominantes, realçando privilégios.",
+        "C": "a luta por direitos iguais foi bem-sucedida, já que todos trabalharam pelo bem comum.",
+        "D": "a injustiça social não pode ser combatida, já que os céticos atrapalham as revoluções.",
+        "E": "as classes privilegiadas foram derrotadas, por haver fiscalização ao cumprimento das leis."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Os sete mandamentos viraram um só: “todos os animais são iguais, mas alguns são mais iguais que outros”. O <strong>ideal de igualdade foi corrompido</strong> pelos porcos, o grupo no poder, que passaram a ter privilégios, como fez a burocracia soviética. Alternativa <strong>B</strong>.</p><p>O excerto mostra que a igualdade não chegou (A e C). O texto não culpa os céticos (D). Os privilegiados não foram derrotados; um novo grupo privilegiado surgiu (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "Revolução Russa"
+      ]
+    },
+    {
+      "numero": 34,
+      "materia": "Física",
+      "assunto": "Termologia",
+      "origem": {
+        "numeroOriginal": 34
+      },
+      "enunciado": "<p>No trecho do livro <em>Os Trabalhadores do Mar </em> de Victor Hugo, com tradução de Machado de Assis (1866), o narrador descreve a situação da embarcação Durande no momento de um choque com rochedos.</p><p class=\"apoio\">Não estava avariada a máquina, e continuando à disposição do navio enquanto o fogo não estava apagado, isto é, por alguns minutos, podia-se, à força de rodas e de vapor, recuar e arrancar o navio do escolho. Nesse caso, iria ao fundo imediatamente. O rochedo até certo ponto tapava o rombo e tolhia a passagem da água.</p><p class=\"fonte\">&lt;https://tinyurl.com/39hehy2c&gt; Acesso em: 20.08.2026.</p><p>Nesse tipo de máquina a vapor, a queima do combustível libera energia para a água de uma caldeira, produzindo vapor sob alta pressão. Este, por sua vez, movimenta pistões do motor para girar rodas de pás, mecanismo responsável pela propulsão do navio. Mesmo com toda a sua capacidade de operação, a máquina a vapor não poderia converter integralmente toda a energia térmica recebida da combustão em trabalho mecânico. Assim, nesse processo, é correto afirmar que essa impossibilidade de conversão integral está relacionada ao fato de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "as máquinas térmicas não realizarem trabalho mecânico.",
+        "B": "a energia química do combustível ser dissipada durante a combustão.",
+        "C": "a lei da conservação da energia impedir qualquer transformação de calor em trabalho.",
+        "D": "a energia recebida ser parcialmente dissipada por atrito, por vibrações e em regiões de menor temperatura.",
+        "E": "o calor total fornecido pela máquina ser necessariamente convertido em energia potencial."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>Pela segunda lei da termodinâmica, nenhuma máquina térmica transforma todo o calor recebido em trabalho. Parte da energia é <strong>dissipada por atrito e vibrações e cedida à fonte fria</strong> (regiões de menor temperatura). Alternativa <strong>D</strong>.</p><p>Máquinas térmicas realizam trabalho; o vapor move os pistões (A). A energia química vira calor na combustão, e é esse calor que alimenta a máquina (B). A conservação da energia não impede transformar calor em trabalho (C). O calor não vira necessariamente energia potencial (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "máquinas térmicas",
+        "segunda lei da termodinâmica"
+      ]
+    },
+    {
+      "numero": 35,
+      "materia": "Física",
+      "assunto": "Óptica",
+      "origem": {
+        "numeroOriginal": 35
+      },
+      "enunciado": "<p>O excerto é parte do conto <em>O Espelho</em>, de Machado de Assis (1882). Nesse conto, o alferes Jacobina conta aos companheiros o desafio de se encarar diante de um grande espelho no qual era possível ver o corpo inteiro.</p><p class=\"apoio\">Convém dizer-lhes que, desde que ficara só, não olhara uma só vez para o espelho. (...) A realidade das leis físicas não permite negar que o espelho reproduziu-me textualmente, com os mesmos contornos e feições (...).</p><p class=\"fonte\">&lt;https://tinyurl.com/yc5vyuve&gt; Acesso em: 25.08.2026.</p><p>Suponha que esse espelho seja perfeitamente plano, liso (isento de deformações) e esteja posicionado na vertical. Em relação a um eixo perpendicular que passa pelo espelho e pelo objeto (Jacobina) à sua frente, podemos classificar a imagem formada da personagem em relação ao tamanho, à orientação e à natureza como</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "maior, invertida e virtual.",
+        "B": "igual, direita e virtual.",
+        "C": "maior, direita e real.",
+        "D": "igual, direita e real.",
+        "E": "igual, invertida e virtual."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O espelho plano forma uma imagem <strong>do mesmo tamanho</strong> do objeto, <strong>direita</strong> (não fica de cabeça para baixo) e <strong>virtual</strong>, porque se forma atrás do espelho, no prolongamento dos raios. Alternativa <strong>B</strong>.</p><p>A imagem não é maior (A e C) nem invertida verticalmente (E); há só a troca entre direita e esquerda. Não é real, porque os raios não se cruzam de fato (C e D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "espelho plano"
+      ]
+    },
+    {
+      "numero": 36,
+      "materia": "Física",
+      "assunto": "Movimento circular",
+      "origem": {
+        "numeroOriginal": 36
+      },
+      "enunciado": "<p>Leia o trecho do livro <em>O Fim da Infância</em>, de A. C. Clarke.</p><p class=\"apoio\">As grandes naves tinham vindo das incógnitas profundezas do espaço. (...) Durante seis dias, elas haviam flutuado, imóveis, sobre as cidades dos homens, sem dar a entender que sabiam da sua existência. (...) Não havia coincidência que pudesse ter levado aquelas possantes naves a pairar precisamente sobre Nova York, Londres, Paris, Moscou, Roma, Cidade do Cabo, Tóquio, Canberra…</p><p class=\"fonte\">&lt;https://tinyurl.com/yhyd9ph7&gt; Acesso em: 02.09.2026.</p><p>Apesar de as naves serem hologramas, o trecho deixa entender que se trata de naves posicionadas de forma geoestacionária, portanto, aproximadamente a 36 000 km de altitude e com órbita contida no plano do Equador, assim como alguns satélites artificiais.</p><p>Sobre a linha do Equador, em seu movimento de rotação, a Terra tem uma velocidade tangencial aproximada de 1 675 km/h (465 m/s), mas essa velocidade diminui à medida que a latitude aumenta. Isso é representado no gráfico pelas cidades citadas com maior e menor latitudes.</p>[[fig:1]]<p>Considerando as informações apresentadas, é correto afirmar que o posicionamento de um objeto geoestacionário é possível se ele possuir</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q36.webp",
+          "alt": "Gráfico “Velocidade tangencial da Terra por latitude”: no eixo horizontal, a latitude, de 0 a 90 graus; no vertical, a velocidade, de 0 a 1 800 km/h. A curva começa em 1 675 km/h na latitude 0 e cai até zero em 90°. Dois pontos marcados: Cidade do Cabo (34°; 1 389 km/h) e Moscou (56°; 937 km/h)."
+        }
+      ],
+      "alternativas": {
+        "A": "uma velocidade de rotação de 1 389 km/h na latitude de Moscou.",
+        "B": "uma velocidade de rotação de 1 675 km/h na latitude da Cidade do Cabo.",
+        "C": "uma velocidade menor que 937 km/h para latitudes abaixo de 60°.",
+        "D": "a velocidade angular de rotação maior que 465 m/s em qualquer ponto em que está posicionado.",
+        "E": "a mesma velocidade angular da Terra e uma altitude aproximada de 36 000 km no plano da latitude 0."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Um objeto geoestacionário fica parado em relação ao solo porque dá uma volta a cada 24 horas: tem a <strong>mesma velocidade angular da Terra</strong>. Isso só funciona numa órbita no plano do Equador (latitude 0), a cerca de 36 000 km de altitude. Alternativa <strong>E</strong>.</p><p>O gráfico mostra que 1 389 km/h é a velocidade na Cidade do Cabo, e não em Moscou (A), e 1 675 km/h é a do Equador, não a da Cidade do Cabo (B). A órbita geoestacionária não fica sobre outras latitudes, e o gráfico dá velocidades maiores que 937 km/h abaixo de 56° (C). Velocidade angular se mede em rad/s, não em m/s, e deve ser igual à da Terra, não maior (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "satélite geoestacionário",
+        "latitude"
+      ]
+    },
+    {
+      "numero": 37,
+      "materia": "Física",
+      "assunto": "Energia",
+      "origem": {
+        "numeroOriginal": 37
+      },
+      "enunciado": "<p>Leia o excerto do livro <em>Revolução dos Bichos,</em> de George Orwell (1945).</p><p class=\"apoio\">Depois de fazer o levantamento do terreno, Bola de Neve declarou que este era o lugar perfeito para um moinho de vento, que podia ser feito para alimentar um dínamo e abastecer a fazenda com energia elétrica.</p><p class=\"fonte\">&lt;https://tinyurl.com/mr26uw8s&gt; Acesso em: 02.09.2026.</p><p>Um moinho de vento funciona, basicamente, com a movimentação do ar (vento) que gira as hélices, cuja rotação, por sua vez, movimenta as pás em um gerador de eletricidade.</p><p>Sobre o funcionamento descrito do moinho, é correto afirmar que ocorre conversão de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "energia cinética → energia elétrica → energia gravitacional.",
+        "B": "energia química → energia térmica → energia mecânica.",
+        "C": "energia cinética → energia mecânica → energia elétrica.",
+        "D": "energia potencial → energia química → energia elétrica.",
+        "E": "energia cinética → energia química → energia térmica."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O vento tem <strong>energia cinética</strong>, que faz as hélices girarem (<strong>energia mecânica</strong> de rotação); o gerador transforma esse giro em <strong>energia elétrica</strong>. Alternativa <strong>C</strong>.</p><p>A energia elétrica é o fim do processo, não vira energia gravitacional (A). Não há energia química nem térmica num moinho de vento (B, D e E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "transformação de energia",
+        "energia eólica"
+      ]
+    },
+    {
+      "numero": 38,
+      "materia": "Física",
+      "assunto": "Cinemática",
+      "origem": {
+        "numeroOriginal": 38
+      },
+      "enunciado": "<p>Na segunda jornada do livro <em>Diálogo Sobre Os Dois Máximos Sistemas,</em> de Galileu Galilei, Salviati, personagem que representa as ideias copernicanas do autor, afirma, em um dos seus argumentos, que uma “pedra cai sempre no mesmo lugar do navio, esteja ele parado ou movendo-se com qualquer velocidade”. Considere que um navio se move em linha reta e está próximo e paralelo à costa, mantendo velocidade constante de 4,0 m/s. Uma pequena esfera é abandonada do alto do mastro e leva 2,0 s para alcançar o convés do próprio navio. Desprezando a resistência do ar e os efeitos de paralaxe, um observador parado na terra calcularia um deslocamento horizontal da esfera, em relação à margem, de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "0,5 m.",
+        "B": "1,0 m.",
+        "C": "2,0 m.",
+        "D": "4,0 m.",
+        "E": "8,0 m."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Durante a queda, a esfera mantém a velocidade horizontal do navio, 4,0 m/s, por inércia. Em 2,0 s, para quem está na margem, ela anda 4,0 · 2,0 = <strong>8,0 m</strong> na horizontal. Alternativa <strong>E</strong>.</p><p>0,5 m (A) e 1,0 m (B) vêm de dividir em vez de multiplicar. 2,0 m (C) é o tempo confundido com distância, e 4,0 m (D) é a distância percorrida em apenas 1 s.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "movimento uniforme",
+        "referencial"
+      ]
+    },
+    {
+      "numero": 39,
+      "materia": "Física",
+      "assunto": "Eletricidade",
+      "origem": {
+        "numeroOriginal": 39
+      },
+      "enunciado": "<p>No livro <em>Vinte Mil Léguas Submarinas, </em>de Júlio Verne (1870), o Capitão Nemo impede a entrada dos habitantes papuas a bordo do Nautilus utilizando um corrimão metálico eletrificado.</p><p>Suponha que o sistema elétrico que alimentava o corrimão operasse com ddp (<em>U</em>) de 100 V e corrente elétrica (<em>i</em>) de 10,0 mA enquanto estivesse ativado. A partir dessas informações, podemos determinar que a potência elétrica (<em>P</em>) fornecida ao sistema, em watts, é de</p><p>Considere:</p><p>\\(P = i \\times U\\)</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "1.",
+        "B": "10.",
+        "C": "100.",
+        "D": "1 000.",
+        "E": "10 000."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>10,0 mA = 0,010 A. Então \\(P = i \\times U = 0{,}010 \\times 100 = 1\\ \\text{W}\\). Alternativa <strong>A</strong>.</p><p>10 W (B) usa 0,1 A, e 100 W (C) usa 1 A. 1 000 W (D) multiplica 10 por 100 sem converter miliampères para ampères, e 10 000 W (E) erra ainda mais a conversão.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "potência elétrica"
+      ]
+    },
+    {
+      "numero": 40,
+      "materia": "História",
+      "assunto": "Brasil Colônia",
+      "origem": {
+        "numeroOriginal": 40
+      },
+      "enunciado": "<p class=\"apoio\">Veio também um sacerdote de sua religião, de negras vestes, para plantar a cruz na terra selvagem. Poti foi o primeiro que ajoelhou aos pés do sagrado lenho; não sofria ele que nada mais o separasse de seu irmão branco. Deviam ter ambos um só Deus, como tinham um só coração. Ele recebeu com o batismo o nome do santo cujo era o dia e o do rei, a quem ia servir, e sobre os dois o seu, na língua dos novos irmãos. Sua fama cresceu, e ainda hoje é o orgulho da terra, onde ele primeiro viu a luz.</p><p class=\"apoio\">ALENCAR, José de. <em>Iracema</em>. São Paulo: Moderna, 1993. p. 83.</p><p>A passagem permite relacionar a narrativa literária a uma prática característica da colonização portuguesa, que esteve associada à</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "preservação das religiões indígenas diante da presença portuguesa.",
+        "B": "autonomia das populações indígenas perante a administração colonial portuguesa.",
+        "C": "separação entre a ação missionária e os interesses políticos da Coroa portuguesa.",
+        "D": "formação de comunidades indígenas independentes do domínio português.",
+        "E": "conversão dos indígenas e à expansão do cristianismo entre as populações colonizadas."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Poti se ajoelha diante da cruz, é batizado e recebe um nome cristão e português. O trecho mostra a <strong>conversão dos indígenas</strong> e a expansão do cristianismo, uma prática central da colonização portuguesa. Alternativa <strong>E</strong>.</p><p>O batismo substitui a religião indígena, não a preserva (A). Poti passa a servir ao rei português, sem autonomia (B e D). A ação missionária andava junto com os interesses da Coroa (C).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "catequese",
+        "povos indígenas"
+      ]
+    },
+    {
+      "numero": 41,
+      "materia": "História",
+      "assunto": "Brasil Império",
+      "origem": {
+        "numeroOriginal": 41
+      },
+      "enunciado": "<p class=\"apoio\">Senhor Deus dos desgraçados!<br>Dizei-me vós, Senhor Deus!<br>Se é loucura... se é verdade<br>Tanto horror perante os céus?!<br>Ó mar! por que não apagas<br>Co’a esponja de tuas vagas<br>De teu manto este borrão?<br>Astros! noites! tempestades!<br>Rolai das imensidades!<br>Varrei os mares, tufão!</p><p class=\"apoio\">Quem são estes desgraçados<br>Que não encontram em vós<br>Mais que o rir calmo da turba<br>Que excita a fúria do algoz?<br>[…]</p><p class=\"fonte\">ALVES, Castro. <em>O Navio Negreiro e outros poemas</em>. São Paulo: Melhoramentos, 2013. pp. 21-22.</p><p>A indignação expressa no poema aproxima a produção de Castro Alves ao movimento</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "republicano, que defendia a substituição da monarquia por um regime baseado na soberania popular.",
+        "B": "federalista, que defendia a ampliação da autonomia das províncias diante do poder central do Império.",
+        "C": "restaurador, que defendia o retorno de D. Pedro I e a recuperação de sua autoridade política no Brasil.",
+        "D": "abolicionista, que defendia a extinção da escravidão e mobilizava diferentes setores da sociedade brasileira.",
+        "E": "liberal, que defendia a ampliação das liberdades econômicas e a redução da intervenção do Estado na sociedade."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>“O Navio Negreiro” denuncia o horror do tráfico de africanos escravizados. Castro Alves, o “poeta dos escravos”, ligou sua poesia ao movimento <strong>abolicionista</strong>. Alternativa <strong>D</strong>.</p><p>O poema não trata da forma de governo (A), da autonomia das províncias (B) nem da volta de D. Pedro I, cujo movimento restaurador acabou em 1834, antes da obra (C). Também não discute liberdades econômicas (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "abolicionismo",
+        "Castro Alves"
+      ]
+    },
+    {
+      "numero": 42,
+      "materia": "História",
+      "assunto": "Ditadura militar",
+      "origem": {
+        "numeroOriginal": 42
+      },
+      "enunciado": "[[fig:1]]<p>O poema foi escrito em 1975, durante o exílio do autor em Buenos Aires.</p><p>O contexto político em que a obra foi produzida foi marcado pela</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q42.webp",
+          "alt": "Trecho de “Poema Sujo”, de Ferreira Gullar, em oito versos curtos, com palavras repetidas que sugerem escuridão e sufocamento, como “turvo”, “contra o muro” e “escuro”. Fonte: GULLAR, Ferreira. Poema Sujo. Rio de Janeiro: José Olympio, 2016. p. 31."
+        }
+      ],
+      "alternativas": {
+        "A": "abertura democrática e pela realização de eleições presidenciais diretas.",
+        "B": "manutenção das instituições democráticas e pela ampliação das liberdades de expressão.",
+        "C": "censura, pela repressão política e pela restrição de direitos durante a ditadura civil-militar.",
+        "D": "consolidação da democracia representativa e pela organização de partidos políticos.",
+        "E": "descentralização do poder e pela autonomia política dos estados brasileiros."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>Em 1975, o Brasil vivia a ditadura civil-militar (1964-1985), com <strong>censura, repressão e restrição de direitos</strong>. Gullar estava exilado justamente por perseguição política. Alternativa <strong>C</strong>.</p><p>As eleições diretas para presidente só voltaram em 1989 (A). As instituições democráticas e a liberdade de expressão estavam suprimidas (B). Havia bipartidarismo imposto (Arena e MDB), não democracia consolidada (D). O regime centralizou o poder, com governadores escolhidos de forma indireta (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "censura",
+        "exílio"
+      ]
+    },
+    {
+      "numero": 43,
+      "materia": "História",
+      "assunto": "História contemporânea",
+      "origem": {
+        "numeroOriginal": 43
+      },
+      "enunciado": "<p class=\"apoio\">A cidade começava a despertar. Pelas ruas, passavam homens apressados, envolvidos em seus pensamentos, e, por entre eles, surgiam aqui e ali rostos fatigados, olhos sombrios, mãos calejadas. O apito da fábrica chamava os trabalhadores. As pessoas caminhavam em silêncio, como se carregassem dentro de si alguma coisa pesada e dolorosa.</p><p class=\"apoio\">GORKI, Máximo. <em>A Mãe</em>. Moscou: Edições Raduga, 1987. pp. 7-8.</p><p>A situação apresentada no trecho permite identificar características da sociedade russa que contribuíram para as transformações políticas do início do século XX. Entre essas transformações, estão a</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "manutenção de uma sociedade pouco afetada pela industrialização devido à predominância da população camponesa.",
+        "B": "formação de um proletariado urbano submetido a condições difíceis de trabalho devido à expansão das fábricas.",
+        "C": "melhoria das condições de vida dos trabalhadores e a consolidação de relações harmoniosas nas fábricas.",
+        "D": "permanência das atividades agrícolas como base exclusiva da economia e a consequente redução da importância dos trabalhadores urbanos.",
+        "E": "integração das classes populares às instituições políticas do Império e a ampliação dos direitos sociais dos trabalhadores."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O trecho mostra o apito da fábrica chamando trabalhadores cansados, de mãos calejadas. É a <strong>formação de um proletariado urbano</strong> explorado, com a industrialização da Rússia, base das revoluções de 1905 e 1917. Alternativa <strong>B</strong>.</p><p>O texto mostra uma cidade industrial, não uma sociedade pouco afetada pela indústria (A e D). As condições eram duras, e não havia harmonia nas fábricas (C). O czarismo não integrou os trabalhadores nem ampliou seus direitos (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Revolução Russa",
+        "proletariado"
+      ]
+    },
+    {
+      "numero": 44,
+      "materia": "História",
+      "assunto": "Brasil República",
+      "origem": {
+        "numeroOriginal": 44
+      },
+      "enunciado": "<p class=\"apoio\">Pois viera a seca […] Os pés calosos, duros como cascos, metidos em alpercatas novas, caminhariam meses. Ou não caminhariam? Sinhá Vitória achou que sim. […] Dentro de pouco tempo estaria magra, de seios bambos. Mas recuperaria as carnes. E talvez esse lugar para onde iam fosse melhor que os outros onde tinham estado.</p><p class=\"apoio\">RAMOS, Graciliano. <em>Vidas Secas</em>. Rio de Janeiro: José Olympio, 1 ed., 1938. pp. 98-99.</p><p>O texto remete às condições climáticas que caracterizaram certas regiões do Nordeste ao longo dos séculos XIX e XX. Essas condições</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "provocaram a industrialização acelerada do Nordeste, reduzindo a dependência da população em relação às atividades agrícolas.",
+        "B": "contribuíram para intensificar problemas sociais no Nordeste, incluindo deslocamentos populacionais e agravamento da pobreza.",
+        "C": "foram superadas durante a Primeira República por políticas federais que eliminaram os deslocamentos da população sertaneja.",
+        "D": "tiveram impacto limitado sobre a população rural, pois a economia nordestina já estava predominantemente baseada na indústria.",
+        "E": "deixaram de constituir um problema social relevante durante a Era Vargas devido à modernização das atividades agrícolas nordestinas."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>As secas no sertão nordestino agravaram a fome e a pobreza e provocaram <strong>deslocamentos populacionais</strong>, como a retirada da família de Fabiano em <em>Vidas Secas</em>. Alternativa <strong>B</strong>.</p><p>As secas não industrializaram o Nordeste (A), cuja economia era agrária (D). A Primeira República não acabou com as migrações (C), e o problema continuou na Era Vargas e depois (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "seca",
+        "migração"
+      ]
+    },
+    {
+      "numero": 45,
+      "materia": "História",
+      "assunto": "Brasil República",
+      "origem": {
+        "numeroOriginal": 45
+      },
+      "enunciado": "<p class=\"apoio\">Não havia homem mais sincero do que ele. O que pensava, dizia; o que fazia, fazia-o com toda a sinceridade. Não era capaz de uma mentira, de uma dissimulação, de uma reserva. Era um homem de boa-fé, incapaz de compreender que se pudesse pensar uma coisa e dizer outra.</p><p class=\"apoio\">BARRETO, Lima. <em>Triste fim de Policarpo Quaresma</em>.</p><p>A caracterização de Policarpo Quaresma apresentada no trecho pode ser relacionada tanto à construção da personagem quanto ao contexto histórico da Primeira República. Nesse contexto, a sinceridade caracteriza uma personagem</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "idealista e ingênua, enquanto a narrativa permite questionar uma sociedade marcada por disputas políticas e contradições dos republicanos.",
+        "B": "cética e indiferente, enquanto a narrativa representa uma sociedade politicamente estável e sem conflitos durante o período republicano.",
+        "C": "calculista e dissimulada, enquanto a narrativa retrata a consolidação de instituições democráticas com ampla participação popular.",
+        "D": "essencialmente individualista, enquanto a narrativa apresenta a redução da influência das elites políticas durante os primeiros anos da República.",
+        "E": "crítica das ideias nacionalistas, enquanto a narrativa representa a superação das desigualdades sociais pela modernização econômica republicana."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Policarpo é sincero a ponto de não entender que alguém diga uma coisa e pense outra: é uma personagem <strong>idealista e ingênua</strong>. Ao fazê-lo sofrer em meio à política da Primeira República, Lima Barreto critica as disputas e contradições dos republicanos. Alternativa <strong>A</strong>.</p><p>Policarpo não é cético nem indiferente, e a República retratada é cheia de conflitos, como a Revolta da Armada (B). Ele não é calculista nem dissimulado, e não havia ampla participação popular (C). Ele é patriota, não individualista, e as elites mandavam na política (D). Policarpo é nacionalista ao extremo, e o livro não mostra o fim das desigualdades (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "Primeira República",
+        "literatura pré-modernista"
+      ]
+    },
+    {
+      "numero": 46,
+      "materia": "Raciocínio lógico",
+      "assunto": "Lógica",
+      "origem": {
+        "numeroOriginal": 46
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 46 a 48.</p><p class=\"apoio\">Publicado em 1950, o livro <em>Eu, Robô</em>, escrito por Isaac Asimov, enumera as Três Leis da Robótica:</p><p class=\"apoio\"><strong>1ª Lei:</strong> um robô não pode ferir um humano ou permitir que um humano sofra algum mal;</p><p class=\"apoio\"><strong>2ª Lei:</strong> os robôs devem obedecer às ordens dos humanos, exceto nos casos em que tais ordens entrem em conflito com a Primeira lei; e</p><p class=\"apoio\"><strong>3ª Lei:</strong> um robô deve proteger sua própria existência, desde que não entre em conflito com as leis anteriores.</p><p class=\"apoio\">Com o livro, a ficção científica deixou de ser fantasia para entrar no campo da discussão ética sobre a nossa relação com a tecnologia.</p><p class=\"fonte\">&lt;https://tinyurl.com/uj53au&gt; Acesso em: 29.08.2026. Adaptado.</p><p>Um argumento dedutivo é válido quando sua conclusão decorre necessariamente das premissas.</p><p>Considerando as Leis da Robótica apresentadas no texto, assinale a alternativa que apresenta um argumento dedutivo válido.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "Todo robô deve proteger sua própria existência. O robô WALL-E pode desobedecer a ordens humanas. Logo, WALL-E é indestrutível.",
+        "B": "Nenhum robô pode permitir que um ser humano sofra algum mal. O robô R2-D2 deve proteger a sua própria existência. Portanto, R2-D2 não deve se pôr em risco para salvar um ser humano.",
+        "C": "Alguns robôs devem obedecer às ordens humanas. Todo robô não pode ferir um humano. Logo, alguns robôs devem se autodestruir para proteger humanos.",
+        "D": "Nenhum robô pode ferir um ser humano. O robô T-800 deve proteger sua própria existência. Portanto, T-800 não deve obedecer a ordens humanas.",
+        "E": "Todo robô não pode ferir um humano. O robô C3-PO recebeu a ordem de causar dano a um ser humano. Logo, C3-PO não deve obedecer à ordem."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Se nenhum robô pode ferir um humano e C3-PO recebeu a ordem de ferir um, então obedecer o faria violar a premissa. A conclusão de que <strong>C3-PO não deve obedecer</strong> decorre necessariamente das premissas (e bate com a 2ª Lei). Alternativa <strong>E</strong>.</p><p>Proteger a própria existência não torna um robô indestrutível (A). A premissa de não deixar um humano sofrer leva ao contrário da conclusão de R2-D2 (B). Da obrigação de não ferir humanos não decorre que algum robô deva se autodestruir (C). Proteger a própria existência não implica desobedecer a todas as ordens humanas (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "argumento dedutivo",
+        "silogismo"
+      ]
+    },
+    {
+      "numero": 47,
+      "materia": "Raciocínio lógico",
+      "assunto": "Lógica",
+      "origem": {
+        "numeroOriginal": 47
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 46 a 48.</p><p class=\"apoio\">Publicado em 1950, o livro <em>Eu, Robô</em>, escrito por Isaac Asimov, enumera as Três Leis da Robótica:</p><p class=\"apoio\"><strong>1ª Lei:</strong> um robô não pode ferir um humano ou permitir que um humano sofra algum mal;</p><p class=\"apoio\"><strong>2ª Lei:</strong> os robôs devem obedecer às ordens dos humanos, exceto nos casos em que tais ordens entrem em conflito com a Primeira lei; e</p><p class=\"apoio\"><strong>3ª Lei:</strong> um robô deve proteger sua própria existência, desde que não entre em conflito com as leis anteriores.</p><p class=\"apoio\">Com o livro, a ficção científica deixou de ser fantasia para entrar no campo da discussão ética sobre a nossa relação com a tecnologia.</p><p class=\"fonte\">&lt;https://tinyurl.com/uj53au&gt; Acesso em: 29.08.2026. Adaptado.</p><p>Seja \\(U\\) o conjunto universo formado por todas as possíveis ações de um robô. Considere, ainda, os seguintes subconjuntos de \\(U\\):</p><ul><li>\\(A\\): ações realizadas em cumprimento a ordens humanas;</li><li>\\(D\\): ações que causam danos a humanos; e</li><li>\\(X^c\\): é o complemento de \\(X\\) em relação a \\(U\\) (por exemplo, \\(D^c\\) indicaria ações que não causam danos a humanos).</li></ul><p>Assinale a alternativa que apresenta a expressão correspondente ao conjunto das ações que podem ser realizadas por um robô em cumprimento à 2ª Lei.</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "\\(A \\cap D\\)",
+        "B": "\\(A \\cap D^c\\)",
+        "C": "\\(A^c \\cap D\\)",
+        "D": "\\(A^c \\cap D^c\\)",
+        "E": "\\((A \\cap D)^c\\)"
+      },
+      "gabarito": "B",
+      "explicacao": "<p>A 2ª Lei manda obedecer às ordens humanas (\\(A\\)), exceto quando a ordem causa dano a um humano. As ações permitidas são as que cumprem ordens <strong>e</strong> não causam danos: \\(A \\cap D^c\\). Alternativa <strong>B</strong>.</p><p>\\(A \\cap D\\) (A) são justamente as ordens que causam dano, proibidas pela 1ª Lei. \\(A^c \\cap D\\) (C) são danos fora de ordens, também proibidos. \\(A^c \\cap D^c\\) (D) são ações que não cumprem ordens, fora da 2ª Lei. \\((A \\cap D)^c\\) (E) inclui tudo o que não é ordem com dano, até ações que não cumprem ordem nenhuma.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "conjuntos",
+        "complementar"
+      ]
+    },
+    {
+      "numero": 48,
+      "materia": "Raciocínio lógico",
+      "assunto": "Análise combinatória",
+      "origem": {
+        "numeroOriginal": 48
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 46 a 48.</p><p class=\"apoio\">Publicado em 1950, o livro <em>Eu, Robô</em>, escrito por Isaac Asimov, enumera as Três Leis da Robótica:</p><p class=\"apoio\"><strong>1ª Lei:</strong> um robô não pode ferir um humano ou permitir que um humano sofra algum mal;</p><p class=\"apoio\"><strong>2ª Lei:</strong> os robôs devem obedecer às ordens dos humanos, exceto nos casos em que tais ordens entrem em conflito com a Primeira lei; e</p><p class=\"apoio\"><strong>3ª Lei:</strong> um robô deve proteger sua própria existência, desde que não entre em conflito com as leis anteriores.</p><p class=\"apoio\">Com o livro, a ficção científica deixou de ser fantasia para entrar no campo da discussão ética sobre a nossa relação com a tecnologia.</p><p class=\"fonte\">&lt;https://tinyurl.com/uj53au&gt; Acesso em: 29.08.2026. Adaptado.</p><p>Seja X o número de permutações distintas das letras do primeiro nome do autor citado no texto, e Y o número de permutações distintas das letras do sobrenome desse mesmo autor.</p><p>Nessas condições, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "X + Y = 780.",
+        "B": "Y – X = 600.",
+        "C": "X × Y = 320.",
+        "D": "Y = 6X.",
+        "E": "X = 12Y."
+      },
+      "gabarito": "A",
+      "explicacao": "<p>ISAAC tem 5 letras com o A repetido duas vezes: \\(X = \\frac{5!}{2!} = 60\\). ASIMOV tem 6 letras diferentes: \\(Y = 6! = 720\\). Então X + Y = 60 + 720 = <strong>780</strong>. Alternativa <strong>A</strong>.</p><p>Y − X = 660, não 600 (B). X × Y = 43 200 (C). Y = 12X, não 6X (D). X é menor que Y, então X = 12Y é impossível (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "anagramas",
+        "permutação com repetição"
+      ]
+    },
+    {
+      "numero": 49,
+      "materia": "Raciocínio lógico",
+      "assunto": "Lógica",
+      "origem": {
+        "numeroOriginal": 49
+      },
+      "enunciado": "<p>Leia o excerto do livro <em>O Pequeno Príncipe</em>, de Antoine de Saint-Exupéry. “disse para si o principezinho, ao prosseguir a viagem [...], ‘esse aí’ seria desprezado por todos os outros [que conheci], o rei, o vaidoso, o beberrão, o homem de negócios. [... O próximo era o] sexto planeta [...] o planeta do geógrafo.” Sabendo que, no trecho, a expressão “esse aí” se refere ao acendedor de lampiões, é correto afirmar que o principezinho conheceu o</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "beberrão depois do homem de negócios.",
+        "B": "vaidoso depois do acendedor de lampiões.",
+        "C": "geógrafo antes do acendedor de lampiões.",
+        "D": "acendedor de lampiões depois do homem de negócios.",
+        "E": "geógrafo antes dos demais personagens mencionados."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O príncipe diz que o acendedor seria desprezado por todos os que conheceu antes: o rei, o vaidoso, o beberrão e o homem de negócios. E o próximo, o sexto planeta, era o do geógrafo. A ordem é: rei, vaidoso, beberrão, homem de negócios, acendedor e geógrafo. Ele conheceu o <strong>acendedor depois do homem de negócios</strong>. Alternativa <strong>D</strong>.</p><p>O beberrão veio antes do homem de negócios, na ordem do trecho (A). O vaidoso veio antes do acendedor (B). O geógrafo veio depois do acendedor (C) e de todos os demais (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "ordenação"
+      ]
+    },
+    {
+      "numero": 50,
+      "materia": "Raciocínio lógico",
+      "assunto": "Sequências",
+      "origem": {
+        "numeroOriginal": 50
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 50 e 51.</p><p>O Prêmio Literário José Saramago (PLJS) foi criado em celebração à conquista do Prêmio Nobel de Literatura por José Saramago, em 1998. O PLJS é concedido bienalmente desde 1999 e foi atribuído a uma mulher pela primeira vez em 2003, fato que só voltou a ocorrer em 2011.</p><p>Suponha que, a partir de 2011, o intervalo entre duas premiações femininas consecutivas seja sempre quatro vezes o intervalo entre as duas citadas. Mantido esse padrão, o ano em que ocorreria a próxima premiação de uma mulher seria</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "2019.",
+        "B": "2027.",
+        "C": "2035.",
+        "D": "2043.",
+        "E": "2051."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>O intervalo entre as duas premiações citadas é 2011 − 2003 = 8 anos. Quatro vezes isso dá 32 anos: 2011 + 32 = <strong>2043</strong>. Alternativa <strong>D</strong>.</p><p>2019 (A) soma só 8 anos. 2027 (B) soma 16, o dobro. 2035 (C) soma 24, o triplo. 2051 (E) soma 40, cinco vezes o intervalo.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "progressão aritmética"
+      ]
+    },
+    {
+      "numero": 51,
+      "materia": "Matemática",
+      "assunto": "Progressões",
+      "origem": {
+        "numeroOriginal": 51
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 50 e 51.</p><p>O Prêmio Literário José Saramago (PLJS) foi criado em celebração à conquista do Prêmio Nobel de Literatura por José Saramago, em 1998. O PLJS é concedido bienalmente desde 1999 e foi atribuído a uma mulher pela primeira vez em 2003, fato que só voltou a ocorrer em 2011.</p><p>Na reta numérica, as posições indicadas correspondem aos anos das edições do PLJS, em ordem crescente, a partir de 2003.</p>[[fig:1]]<p>Assinale a alternativa que apresenta, respectivamente, a informação retomada pelo termo “fato”, presente no texto, e a letra que ocupa a posição correspondente ao ano de 2011.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q51.webp",
+          "alt": "Reta numérica com nove posições igualmente espaçadas, marcadas pelas letras P, Q, R, S, T, U, V, X e Z. A primeira posição, P, corresponde a 2003; as demais estão em branco."
+        }
+      ],
+      "alternativas": {
+        "A": "a premiação de uma mulher; R",
+        "B": "a conquista do Prêmio Nobel; T",
+        "C": "a premiação de uma mulher; T",
+        "D": "a conquista do Prêmio Nobel; Z",
+        "E": "a premiação de uma mulher; Z"
+      },
+      "gabarito": "C",
+      "explicacao": "<p>“Fato que só voltou a ocorrer em 2011” retoma a <strong>premiação de uma mulher</strong>, citada logo antes. O prêmio é bienal: P = 2003, Q = 2005, R = 2007, S = 2009 e <strong>T = 2011</strong>. Alternativa <strong>C</strong>.</p><p>O Nobel de Saramago ocorreu uma vez só, em 1998, e não “voltou a ocorrer” (B e D). R é 2007 (A), e Z é 2019 (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "reta numérica",
+        "coesão"
+      ]
+    },
+    {
+      "numero": 52,
+      "materia": "Português",
+      "assunto": "Literatura",
+      "origem": {
+        "numeroOriginal": 52
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 52 a 54.</p><p class=\"apoio\">Filhos do século das luzes!<br>Filhos da Grande nação!<br>Quanto ante Deus vos mostrardes,<br>Tereis um livro na mão:<br>O livro – esse audaz guerreiro<br>Que conquista o mundo inteiro<br>Sem nunca ter Waterloo¹...<br><strong>Eólo² de pensamentos,</strong><br><strong>Que abrira a gruta dos ventos</strong><br><strong>Donde a Igualdade voou!...</strong><br>[...]</p><p class=\"apoio\">Oh! Bendito o que semeia<br>Livros... livros à mão cheia...<br>E manda o povo pensar!<br>O livro caindo n’alma<br>É germe – que faz a palma,<br>É chuva – que faz o mar.</p><p class=\"fonte\">ALVES, Castro. O Livro e A América. In <em>Espumas Flutuantes</em>. São Paulo: Ediouro, s.d. pp. 4-5.</p><p class=\"fonte\">1. <strong>Waterloo</strong>: referência à batalha de Waterloo, confronto decisivo travado em 1815 que levou à derrota de Napoleão. 2. <strong>Eólo</strong>: guardião dos ventos na mitologia grega.</p><p>A passagem em que o eu lírico se dirige diretamente aos interlocutores ocorre em</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "“quanto ante Deus vos mostrardes, / tereis um livro na mão:”.",
+        "B": "“o livro – esse audaz guerreiro / que conquista o mundo inteiro”.",
+        "C": "“Eólo de pensamento, / que abrira a gruta dos ventos”.",
+        "D": "“Oh! Bendito o que semeia / livros... livros à mão cheia...”",
+        "E": "“é germe – que faz a palma, / é chuva – que faz o mar.”"
+      },
+      "gabarito": "A",
+      "explicacao": "<p>Em “quanto ante Deus <strong>vos</strong> mostrardes, / <strong>tereis</strong> um livro na mão”, o pronome “vos” e o verbo na 2ª pessoa do plural mostram o eu lírico falando diretamente com os “Filhos do século das luzes”. Alternativa <strong>A</strong>.</p><p>As outras passagens descrevem o livro (B, C e E) ou quem o espalha (D) na 3ª pessoa, sem se dirigir a ninguém.</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "eu lírico",
+        "interlocutor"
+      ]
+    },
+    {
+      "numero": 53,
+      "materia": "Português",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 53
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 52 a 54.</p><p class=\"apoio\">Filhos do século das luzes!<br>Filhos da Grande nação!<br>Quanto ante Deus vos mostrardes,<br>Tereis um livro na mão:<br>O livro – esse audaz guerreiro<br>Que conquista o mundo inteiro<br>Sem nunca ter Waterloo¹...<br><strong>Eólo² de pensamentos,</strong><br><strong>Que abrira a gruta dos ventos</strong><br><strong>Donde a Igualdade voou!...</strong><br>[...]</p><p class=\"apoio\">Oh! Bendito o que semeia<br>Livros... livros à mão cheia...<br>E manda o povo pensar!<br>O livro caindo n’alma<br>É germe – que faz a palma,<br>É chuva – que faz o mar.</p><p class=\"fonte\">ALVES, Castro. O Livro e A América. In <em>Espumas Flutuantes</em>. São Paulo: Ediouro, s.d. pp. 4-5.</p><p class=\"fonte\">1. <strong>Waterloo</strong>: referência à batalha de Waterloo, confronto decisivo travado em 1815 que levou à derrota de Napoleão. 2. <strong>Eólo</strong>: guardião dos ventos na mitologia grega.</p><p>De acordo com a passagem destacada no poema, os livros são</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "poderosas armas usadas para enfrentar grandes batalhas.",
+        "B": "capazes de espalhar ideais que geram transformação social.",
+        "C": "responsáveis por controlar o comportamento da população.",
+        "D": "criadores de informações que transformam o meio ambiente.",
+        "E": "ferramentas efêmeras de construção do conhecimento."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>Na passagem destacada, o livro é comparado a Éolo, que abriu a gruta dos ventos “donde a Igualdade voou”: os livros <strong>espalham ideais</strong>, como a igualdade, e transformam a sociedade. Alternativa <strong>B</strong>.</p><p>O poema chama o livro de guerreiro que vence “sem nunca ter Waterloo”, ou seja, sem batalhas de verdade (A). Os livros fazem o povo pensar, não o controlam (C). O mar e a palma são metáforas, não o meio ambiente (D). Os livros são apresentados como sementes duradouras, não efêmeras (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "poema"
+      ]
+    },
+    {
+      "numero": 54,
+      "materia": "Português",
+      "assunto": "Literatura",
+      "origem": {
+        "numeroOriginal": 54
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 52 a 54.</p><p class=\"apoio\">Filhos do século das luzes!<br>Filhos da Grande nação!<br>Quanto ante Deus vos mostrardes,<br>Tereis um livro na mão:<br>O livro – esse audaz guerreiro<br>Que conquista o mundo inteiro<br>Sem nunca ter Waterloo¹...<br><strong>Eólo² de pensamentos,</strong><br><strong>Que abrira a gruta dos ventos</strong><br><strong>Donde a Igualdade voou!...</strong><br>[...]</p><p class=\"apoio\">Oh! Bendito o que semeia<br>Livros... livros à mão cheia...<br>E manda o povo pensar!<br>O livro caindo n’alma<br>É germe – que faz a palma,<br>É chuva – que faz o mar.</p><p class=\"fonte\">ALVES, Castro. O Livro e A América. In <em>Espumas Flutuantes</em>. São Paulo: Ediouro, s.d. pp. 4-5.</p><p class=\"fonte\">1. <strong>Waterloo</strong>: referência à batalha de Waterloo, confronto decisivo travado em 1815 que levou à derrota de Napoleão. 2. <strong>Eólo</strong>: guardião dos ventos na mitologia grega.</p><p>O poema apresentado se relaciona ao Romantismo, movimento estético-literário caracterizado</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "pela objetividade rigorosa e pela impessoalidade das descrições do mundo, perceptível em “E manda o povo pensar!”.",
+        "B": "pela ruptura com a realidade e pela busca por verdades alcançáveis pelas sensações, como em “o livro caindo n’alma”.",
+        "C": "pela preocupação com uso denotativo da linguagem e com a estrutura regular dos versos, como em “é germe – que faz a palma”.",
+        "D": "pelo tom elevado da linguagem e pela idealização da realidade, como visível em “audaz guerreiro” e “conquistador do mundo inteiro”.",
+        "E": "pelo contraste entre o rebaixamento do tema e pelo rebuscamento da linguagem, exemplificado em “quanto ante Deus vos mostrardes”."
+      },
+      "gabarito": "D",
+      "explicacao": "<p>A poesia condoreira de Castro Alves tem <strong>tom elevado e grandioso</strong> e idealiza o livro como “audaz guerreiro” que conquista o mundo. Alternativa <strong>D</strong>.</p><p>Objetividade e impessoalidade são marcas do Realismo e do Parnasianismo (A). A busca de verdades pelas sensações lembra o Simbolismo (B). “É germe – que faz a palma” é linguagem conotativa, figurada (C). O tema do poema é nobre, não rebaixado (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Romantismo",
+        "Condoreirismo"
+      ]
+    },
+    {
+      "numero": 55,
+      "materia": "Português",
+      "assunto": "Conectivos",
+      "origem": {
+        "numeroOriginal": 55
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 55 a 57.</p><p class=\"apoio\">…Passei o resto da tarde escrevendo. As quatro e meia o senhor Heitor ligou a luz. Dei banho nas crianças e preparei <strong>para</strong> sair. Fui catar papel, <strong>mas</strong> estava indisposta. Vim embora <strong>porque</strong> o frio era demais. <strong>Quando</strong> cheguei em casa era 22,30. Liguei o radio. Tomei banho. Esquentei comida. Li um pouco. Não sei dormir sem ler. Gosto de manusear um livro. O livro é a melhor invenção do homem.</p><p class=\"fonte\">JESUS, Carolina Maria de. <em>Quarto de despejo: diário de uma favelada</em>. São Paulo: Ática, 2014. p. 21.</p><p>Os termos em destaque expressam, respectivamente, o sentido de</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "finalidade, intensidade, interrogação e tempo.",
+        "B": "finalidade, conformidade, explicação e tempo.",
+        "C": "finalidade, contraste, causa e tempo.",
+        "D": "lugar, concessão, explicação e simultaneidade.",
+        "E": "destino, contraste, interrogação e simultaneidade."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>“Preparei <strong>para</strong> sair” indica finalidade; “<strong>mas</strong> estava indisposta”, contraste; “<strong>porque</strong> o frio era demais”, causa; “<strong>Quando</strong> cheguei”, tempo. Alternativa <strong>C</strong>.</p><p>“Mas” não indica intensidade (A) nem conformidade (B). “Porque” sem acento, no meio da frase, não é interrogativo (A e E). “Para” não indica lugar (D) nem destino aqui (E), e “quando” indica tempo, não simultaneidade (D e E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "conjunções",
+        "preposições"
+      ]
+    },
+    {
+      "numero": 56,
+      "materia": "Português",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 56
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 55 a 57.</p><p class=\"apoio\">…Passei o resto da tarde escrevendo. As quatro e meia o senhor Heitor ligou a luz. Dei banho nas crianças e preparei <strong>para</strong> sair. Fui catar papel, <strong>mas</strong> estava indisposta. Vim embora <strong>porque</strong> o frio era demais. <strong>Quando</strong> cheguei em casa era 22,30. Liguei o radio. Tomei banho. Esquentei comida. Li um pouco. Não sei dormir sem ler. Gosto de manusear um livro. O livro é a melhor invenção do homem.</p><p class=\"fonte\">JESUS, Carolina Maria de. <em>Quarto de despejo: diário de uma favelada</em>. São Paulo: Ática, 2014. p. 21.</p><p>A partir do contexto apresentado, é possível inferir que, para a narradora,</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "a leitura é uma obrigação incômoda incorporada à rotina, pois lê antes de dormir mesmo quando está indisposta.",
+        "B": "a leitura e a escrita representam símbolos sociais da elite intelectual e, portanto, são inacessíveis para a população.",
+        "C": "uma oposição entre os livros e outras invenções existe, pois considera a leitura superior ao rádio, à eletricidade e a outras tecnologias.",
+        "D": "a dedicação de tempo aos livros gera arrependimento, pois ela reconhece que a leitura é substituível por outras atividades rentáveis.",
+        "E": "a leitura e a escrita ocupam espaço importante em sua vida, mesmo em meio às dificuldades vivenciadas."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Mesmo cansada, catando papel no frio e cuidando dos filhos, Carolina escreve à tarde, lê antes de dormir e diz que o livro é “a melhor invenção do homem”. <strong>Ler e escrever têm lugar importante</strong> em sua vida, apesar das dificuldades. Alternativa <strong>E</strong>.</p><p>Ela diz que gosta de ler e não consegue dormir sem ler, então não é obrigação incômoda (A). Ela mesma lê e escreve, logo não são inacessíveis (B). O texto não compara os livros ao rádio ou à luz (C). Não há arrependimento algum (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "diário"
+      ]
+    },
+    {
+      "numero": 57,
+      "materia": "Português",
+      "assunto": "Gêneros textuais",
+      "origem": {
+        "numeroOriginal": 57
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões de 55 a 57.</p><p class=\"apoio\">…Passei o resto da tarde escrevendo. As quatro e meia o senhor Heitor ligou a luz. Dei banho nas crianças e preparei <strong>para</strong> sair. Fui catar papel, <strong>mas</strong> estava indisposta. Vim embora <strong>porque</strong> o frio era demais. <strong>Quando</strong> cheguei em casa era 22,30. Liguei o radio. Tomei banho. Esquentei comida. Li um pouco. Não sei dormir sem ler. Gosto de manusear um livro. O livro é a melhor invenção do homem.</p><p class=\"fonte\">JESUS, Carolina Maria de. <em>Quarto de despejo: diário de uma favelada</em>. São Paulo: Ática, 2014. p. 21.</p><p>Sobre o texto, é correto afirmar que</p>",
+      "imagens": [],
+      "alternativas": {
+        "A": "tanto o tempo presente quanto o passado são usados para representar ações pontuais e concluídas.",
+        "B": "um relato reflexivo é desenvolvido pela narradora, expondo os embates vividos no cotidiano.",
+        "C": "uma ruptura da norma-padrão é utilizada para questionar a padronização da arte.",
+        "D": "orações subordinadas predominam no texto devido à complexidade da linguagem da autora.",
+        "E": "o uso pontual de conjunções evidencia, no texto, a falta de coerência entre os períodos."
+      },
+      "gabarito": "B",
+      "explicacao": "<p>O diário narra o dia a dia difícil da autora (catar papel, o frio, a falta de conforto) e termina com uma reflexão sobre o valor do livro. É um <strong>relato reflexivo</strong> dos embates do cotidiano. Alternativa <strong>B</strong>.</p><p>As ações pontuais estão no pretérito; o presente aparece em hábitos e opiniões, como “Não sei dormir sem ler” (A). Os desvios da norma (“As quatro e meia”, “radio”) são marcas da escrita da autora, não um questionamento da arte (C). Predominam frases curtas e coordenadas, não subordinadas (D). As poucas conjunções não quebram a coerência do texto (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "diário",
+        "relato"
+      ]
+    },
+    {
+      "numero": 58,
+      "materia": "Geografia",
+      "assunto": "Cartografia",
+      "origem": {
+        "numeroOriginal": 58
+      },
+      "enunciado": "[[fig:1]]<p>No poema, aborda-se o fato de o mapa</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q58.webp",
+          "alt": "Poema “Mapa”, de Wislawa Szymborska, em duas estrofes, seguido do endereço da fonte. A primeira estrofe descreve o mapa: de um lado e outro do equador reina um silêncio manso, pontinhos pretos indicam onde vivem pessoas, valas comuns e ruínas não cabem nele, e as fronteiras quase não se veem. Na segunda, o eu lírico diz gostar dos mapas porque mentem, não mostram a dura verdade e, generosos, lhe apresentam um mundo que não é deste mundo."
+        }
+      ],
+      "alternativas": {
+        "A": "representar tridimensionalmente a área territorial, sendo que, quanto maior a área, maior o nível de detalhamento das informações.",
+        "B": "obedecer a regras incontestáveis da cartografia para manter a fidedignidade dos conceitos abordados, como o norte na parte superior.",
+        "C": "exprimir a organização do espaço e os fenômenos político-sociais de forma reduzida e simbólica e, portanto, passível de distorção.",
+        "D": "utilizar uma linguagem universal na expressão de seus conceitos, dispensando o uso de legendas em sua elaboração.",
+        "E": "ser incapaz de expressar fenômenos sociais ou econômicos, já que se restringe à localização espacial de elementos físicos."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O poema diz que os mapas “mentem”: reduzem cidades a pontinhos e deixam de fora valas comuns e ruínas. O mapa representa o espaço de forma <strong>reduzida e simbólica</strong>, e por isso pode distorcer a realidade. Alternativa <strong>C</strong>.</p><p>Mapas são planos, e quanto maior a área representada, menor o detalhe (A). As convenções cartográficas, como o norte em cima, não são incontestáveis, e o poema não fala disso (B). Mapas precisam de legendas (D). Mapas podem representar fenômenos sociais e econômicos; o poema fala até de pessoas e fronteiras (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "multidisciplinar",
+        "mapas",
+        "poema"
+      ]
+    },
+    {
+      "numero": 59,
+      "materia": "Português",
+      "assunto": "Interpretação de texto",
+      "origem": {
+        "numeroOriginal": 59
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 59 e 60.</p>[[fig:1]]<p class=\"fonte\">&lt;https://tinyurl.com/42dkuk6y&gt; Acesso em: 24.09.2026. Original colorido.</p><p>O meme apresenta, na capa do livro, uma síntese bem-humorada do conflito gerador do enredo desenvolvido na obra <em>Dom Casmurro</em>. Nesta obra, o personagem principal passa a suspeitar de uma possível traição da esposa, Capitu, com o amigo, Escobar. Essa suspeita começa a partir de um único olhar dela, sem que haja provas de sua infidelidade.</p><p>Dentro desse contexto, para gerar o humor, o meme se vale</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q59.webp",
+          "alt": "Meme feito sobre a capa do livro Dom Casmurro, de Machado de Assis. No meio da capa aparece uma postagem de rede social de “Maíra do bairro”, que diz: “Ta tudo normal mas de repente minha cabeça cria varias paranoias sobre coisas e eu entro na bad por causa da pessoa e ela nem fez nada”."
+        }
+      ],
+      "alternativas": {
+        "A": "da tradução irreverente feita na capa do livro para o título da obra <em>Dom Casmurro</em>.",
+        "B": "do uso simultâneo de termos estrangeiros e vernaculares em um texto literário.",
+        "C": "de linguagem irreverente que identifica o conflito central da obra como uma paranoia.",
+        "D": "da oposição entre a complexidade da linguagem do meme e a simplicidade da capa.",
+        "E": "da substituição da imagem do protagonista na capa por uma autora desconhecida."
+      },
+      "gabarito": "C",
+      "explicacao": "<p>O meme usa a <strong>linguagem informal</strong> da internet (“cria varias paranoias”, “entro na bad”) para resumir o ciúme de Bentinho, que desconfia de Capitu sem provas, como uma paranoia. Alternativa <strong>C</strong>.</p><p>O título na capa continua <em>Dom Casmurro</em>, sem tradução (A). O único termo estrangeiro (“bad”) não é o centro do humor, e o texto não é literário (B). A linguagem do meme é simples, e não complexa (D). A capa não traz imagem do protagonista substituída por uma autora (E).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "meme",
+        "humor",
+        "Dom Casmurro"
+      ]
+    },
+    {
+      "numero": 60,
+      "materia": "Português",
+      "assunto": "Literatura",
+      "origem": {
+        "numeroOriginal": 60
+      },
+      "enunciado": "<p class=\"chamada\">Leia o texto para responder às questões 59 e 60.</p>[[fig:1]]<p class=\"fonte\">&lt;https://tinyurl.com/42dkuk6y&gt; Acesso em: 24.09.2026. Original colorido.</p><p><em>Dom Casmurro</em> é narrado em primeira pessoa por seu protagonista, Bento Santiago. No meme, apresenta-se uma característica central desse personagem na passagem “cria várias paranoias sobre coisas”.</p><p>Assinale a alternativa em que a passagem da obra evidencia o traço de personalidade explorado no meme.</p>",
+      "imagens": [
+        {
+          "src": "assets/img/fatec-2027-1sem/q59.webp",
+          "alt": "Meme feito sobre a capa do livro Dom Casmurro, de Machado de Assis. No meio da capa aparece uma postagem de rede social de “Maíra do bairro”, que diz: “Ta tudo normal mas de repente minha cabeça cria varias paranoias sobre coisas e eu entro na bad por causa da pessoa e ela nem fez nada”."
+        }
+      ],
+      "alternativas": {
+        "A": "No dia seguinte entrou a dizer de mim nomes feios, e acabou alcunhando-me Dom Casmurro. Os vizinhos, que não gostam dos meus hábitos reclusos e calados, deram curso à alcunha, que afinal pegou.",
+        "B": "O meu fim evidente era atar as duas pontas da vida, e restaurar na velhice a adolescência. Pois, senhor, não consegui recompor o que foi nem o que fui.",
+        "C": "Timidez não é tão ruim moeda, como parece. Se eu fosse destemido, é provável que, com a indignação que experimentei, rompesse a chamar-lhe mentiroso, mas então seria preciso confessar-lhe que estivera à escuta, atrás da porta, e uma ação valia outra.",
+        "D": "Quando me perguntava se sonhara com ela na véspera, e eu dizia que não, ouvia-lhe contar que sonhara comigo, e eram aventuras extraordinárias, que subíamos ao Corcovado pelo ar, que dançávamos na lua...",
+        "E": "Creio haver lido em Tácito que as éguas iberas concebiam pelo vento, se não foi nele, foi noutro autor antigo... Neste particular, a minha imaginação era uma grande égua ibera; a menor brisa lhe dava um potro, que saía logo cavalo de Alexandre..."
+      },
+      "gabarito": "E",
+      "explicacao": "<p>Bento diz que sua imaginação era uma “égua ibera”: qualquer brisa a fazia conceber um potro, que logo virava “cavalo de Alexandre”. Ou seja, de quase nada ele cria grandes suspeitas, o mesmo traço “paranoico” do meme. Alternativa <strong>E</strong>.</p><p>O trecho do apelido mostra o jeito recluso e calado de Bento (A). O de “atar as duas pontas da vida” fala da tentativa de reviver a juventude (B). O da timidez mostra a hesitação dele, não a imaginação desconfiada (C). O dos sonhos fala da imaginação de Capitu, não da dele (D).</p>",
+      "explicacaoRevisada": false,
+      "tags": [
+        "Dom Casmurro",
+        "Machado de Assis"
+      ]
+    }
+  ]
+}
