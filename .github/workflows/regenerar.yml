@@ -1,0 +1,23 @@
+name: Regenerar páginas
+# Roda o --indexar no GitHub e grava o resultado (páginas q/, sitemap, sw.js, índices).
+# Útil quando muda o endereço do site (og:url do index.html) e milhares de páginas q/ mudam juntas,
+# grandes demais para a página de upload. Para rodar: aba Actions > "Regenerar páginas" > Run workflow.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  regenerar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Regenerar
+        run: python3 tools/validar.py --aceitar-assuntos --indexar
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nada mudou" || (git commit -m "Páginas regeneradas (--indexar)" && git push)
