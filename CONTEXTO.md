@@ -9,10 +9,10 @@ Documento para continuar o trabalho numa conversa nova (com uma IA ou com outra 
 O **Treineiros** é um site gratuito de simulados com **provas oficiais** de três vestibulares:
 
 - **ETEC** (Vestibulinho do Centro Paula Souza, ensino técnico em SP): 16 provas, de 2017 a 2027 (1º semestre de 2027 é a mais nova).
-- **FATEC** (Vestibular Fatec, ensino superior tecnológico em SP): 15 provas, de 2017 a 2026.
+- **FATEC** (Vestibular Fatec, ensino superior tecnológico em SP): 16 provas, de 2017 a 2027 (1º semestre de 2027 é a mais nova).
 - **Enem** (Inep): 100 provas, de 1998 a 2026, separadas por área a partir de 2009.
 
-Ao todo, **133 provas e 6.424 questões**. Cada questão tem o gabarito oficial e uma explicação comentada (por que a certa está certa e por que cada errada está errada). 6.045 explicações foram revisadas por professores e voluntários e mostram o selo "Questão revisada". As 379 restantes (as 225 do Enem 2026, as 50 da ETEC 2027/1, as 50 da ETEC 2025/2 e as 54 da FATEC 2025/1) foram escritas com ajuda de IA e mostram "Explicação ainda não revisada".
+Ao todo, **134 provas e 6.484 questões**. Cada questão tem o gabarito oficial e uma explicação comentada (por que a certa está certa e por que cada errada está errada). 6.045 explicações foram revisadas por professores e voluntários e mostram o selo "Questão revisada". As 439 restantes (as 225 do Enem 2026, as 50 da ETEC 2027/1, as 60 da FATEC 2027/1, as 50 da ETEC 2025/2 e as 54 da FATEC 2025/1) foram escritas com ajuda de IA e mostram "Explicação ainda não revisada".
 
 **Propósito** (texto da página Sobre): que estudar com as provas de verdade não dependa de quanto alguém pode pagar. Gratuito e sem limite, tudo num lugar só, correção na hora, feito para se concentrar, para todo mundo (celular, sem internet, acessível).
 
@@ -147,18 +147,17 @@ Decisões de conteúdo já tomadas:
 9. Escolha da língua estrangeira no Enem (Inglês, Espanhol ou as duas).
 10. 15/12/2026: ETEC 2027, 1º semestre (prova de 06/12/2026, tema "Casa e moradia", 50 questões, 21 figuras, explicações ainda não revisadas); frases "sem anúncios" removidas; guia `ADICIONAR-PROVAS.md`; este documento; caminhos das ferramentas de extração passaram a ser relativos ao repositório (antes apontavam para `/home/claude/extracao`).
 11. 15/12/2026, acabamento visual: espaço entre os botões do fim da folha "Mais" (celular), entre a lista de temas extras e "Sortear um tema" (redação), calculadora da FATEC refeita em grade (rótulo em cima, 1 coluna no celular, 2 no PC), links do rodapé sem sublinhado (sublinha no hover/foco), segmentos que não quebram linha no celular, apresentação da prova no simulado com respiro interno, cabeçalho da prova e correção comentada na largura da coluna da questão no PC, "Outras formas de ajudar" em 2×2. Correções de conteúdo: a FATEC teve 64 questões no 2º semestre de 2025 e 60 desde 2026 (texto e calculadora diziam "60 desde 2025"). `tools/gerar_sw.py` passou a ignorar arquivos e pastas que começam com ponto: o `sw.js` estava listando `.gitignore` (e, com commits locais, arquivos de `.git/`), o que pode quebrar a instalação offline.
-
 12. 15/12/2026, preparação para o lançamento: `privacidade.html`; anúncios do AdSense prontos para ligar por `Config.anuncios` (não personalizados, um bloco só, fora da prova); "sem fins lucrativos" trocado por "mantido pelos anúncios e pelo apoio de quem usa"; `tools/raiz-do-dominio/`; filtros da `revisar.html` em grade; `lista.html` vazia ganhou botões no lugar da faixa vazia.
 13. 15/12/2026: repositório renomeado para `treineiros`; `assets/og.png` refeito com o logo atual (fonte em `tools/og/`, refazer com `node tools/og/gerar.js`); links canônicos nas páginas fixas (gerados pelo `--indexar`); `404.html` funciona em qualquer profundidade de endereço; no resultado do Enem Linguagens, botão "Fazer as 5 de Espanhol/Inglês" (abre uma lista com as 5 questões da outra língua).
 14. 15/12/2026: **ETEC 2025/2** (50 questões, 06/07/2025) e **FATEC 2025/1** (54 questões, 12/01/2025), as duas aplicadas pela banca IDECAN e ausentes da página de provas anteriores do Centro Paula Souza (os PDFs estão no armazenamento do próprio CPS). Formato diferente (questões numeradas "1.", linhas divisórias, coluna de rascunho): `rascunho.py` ganhou as opções `NUM_PONTO=1` e `SEM_FIGURAS=1`, e `trabalho/tools/idecan.py` limpa o rascunho dessas provas. Textos sobre o número de questões da FATEC corrigidos (54 até o 1º semestre de 2025).
 15. 16/12/2026: publicação. Envio pelo GitHub (página de upload, pasta por pasta), repositório renomeado, raiz do domínio criada, CI consertado (`ubuntu-24.04`, porque o Playwright 1.56 não roda no `ubuntu-latest` 26.04; Playwright e axe-core instalados no mesmo `npm install --no-save`, senão o segundo apaga o primeiro). A auditoria achou o aviso da `enem.html` com texto claro sobre fundo claro (invisível) e dois contrastes fracos, corrigidos.
+16. 28/12/2026: **FATEC 2027/1** (prova de 13/12/2026, tema implícito "livros e literatura", 60 questões, 15 figuras, gabarito retificado com Q10 e Q15 trocadas para B, explicações ainda não revisadas). Poemas com direitos (Gullar, Szymborska, Langston Hughes) como imagem; Castro Alves transcrito (domínio público). Com ela, nenhuma edição fica "em breve"; o teste 17 do navegador passou a conferir que a FATEC 2027/1 aparece disponível.
 ---
 
 ## 10. Pendências e próximos passos conhecidos
 
 - **Lançamento e anúncios**: ver a seção 10.1, abaixo. O código está pronto; faltam os passos do dono (domínio, conta do AdSense, painel).
-- Revisar por pessoas as 379 explicações novas (Enem 2026, ETEC 2027/1, ETEC 2025/2 e FATEC 2025/1). Das que eu escrevi, as que mais merecem atenção: Enem 2026 Matemática Q168 (projeção dos blocos) e Q171 (usa π ≈ 3,14 sem o enunciado dar).
-- Prova que aconteceu e ainda está "em breve" em `data/edicoes.json`: **FATEC 2027/1** (13/12/2026; caderno e gabarito ainda não publicados no site oficial em 15/12/2026). Precisam dos PDFs do caderno e do gabarito (o ambiente de trabalho não baixa arquivos da internet: o dono anexa). Seguir `ADICIONAR-PROVAS.md`.
+- Revisar por pessoas as 439 explicações novas (Enem 2026, ETEC 2027/1, FATEC 2027/1, ETEC 2025/2 e FATEC 2025/1). Das que eu escrevi, as que mais merecem atenção: Enem 2026 Matemática Q168 (projeção dos blocos) e Q171 (usa π ≈ 3,14 sem o enunciado dar).
 
 ### 10.1 Lançamento (passo a passo do dono)
 
